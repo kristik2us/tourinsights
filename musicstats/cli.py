@@ -22,6 +22,16 @@ def _int_or_none(v):
         return None
 
 
+def _positive_int(v):
+    try:
+        n = int(v)
+    except ValueError as e:
+        raise argparse.ArgumentTypeError("must be an integer") from e
+    if n <= 0:
+        raise argparse.ArgumentTypeError("must be greater than zero")
+    return n
+
+
 def _analyze_one(data, args, params, row: dict | None = None) -> dict:
     row = row or {}
     score, parts = popularity_score(data)
@@ -216,9 +226,9 @@ def main(argv=None) -> int:
     a.add_argument("artists", nargs="*")
     a.add_argument("--file", help="text file with one artist per line")
     a.add_argument("--metrics", help="offline: CSV of artist metrics instead of calling APIs")
-    a.add_argument("--capacity", type=int, help="venue capacity (guessed from the venue name if omitted)")
+    a.add_argument("--capacity", type=_positive_int, help="venue capacity (guessed from the venue name if omitted)")
     a.add_argument("--venue", help="venue name (used to guess capacity when --capacity is omitted)")
-    a.add_argument("--shows", type=int, help="number of shows on the tour/run (default: model default)")
+    a.add_argument("--shows", type=_positive_int, help="number of shows on the tour/run (default: model default)")
     a.add_argument("--verified-fan", action="store_true", help="sale uses verified-fan / registration gating")
     a.add_argument("--json", help="write full results to JSON")
     a.add_argument("--csv", help="write ranked summary to CSV")

@@ -45,6 +45,11 @@ class ModelTests(unittest.TestCase):
         self.assertEqual(guess_capacity("SoFi Stadium")[0], 50000)
         self.assertEqual(guess_capacity("Crypto.com Arena")[0], 16000)
 
+    def test_estimate_rejects_nonpositive_capacity_and_shows(self):
+        for kwargs in ({"capacity": 0}, {"shows": 0}, {"capacity": -1}, {"shows": -1}):
+            with self.subTest(kwargs=kwargs), self.assertRaises(ValueError):
+                estimate_show(BIG, Params(), **kwargs)
+
 
 class BotTests(unittest.TestCase):
     def test_classifies_obvious_human_and_bot(self):
@@ -109,6 +114,10 @@ class WebTests(unittest.TestCase):
             web.analyze({"artist": ""}, Params(), {})
         with self.assertRaises(ValueError):
             web.analyze({"artist": "x", "capacity": "-5"}, Params(), {})
+        with self.assertRaises(ValueError):
+            web.analyze({"artist": "x", "capacity": "0"}, Params(), {})
+        with self.assertRaises(ValueError):
+            web.analyze({"artist": "x", "shows": "0"}, Params(), {})
 
 
 class WikipediaTests(unittest.TestCase):

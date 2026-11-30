@@ -30,13 +30,15 @@ def _get_clients() -> dict:
         return _clients
 
 
-def _num(v, cast=float):
+def _num(v, cast=float, *, positive=False):
     if v is None or str(v).strip() == "":
         return None
     try:
         n = cast(float(str(v).replace(",", "")))
     except ValueError:
         raise ValueError(f"not a number: {v!r}")
+    if positive and n <= 0:
+        raise ValueError(f"must be greater than zero: {v!r}")
     if n < 0:
         raise ValueError(f"must be non-negative: {v!r}")
     return n
@@ -49,8 +51,8 @@ def analyze(req: dict, params: Params, clients: dict) -> dict:
     venue = (req.get("venue") or "").strip() or None
     city = (req.get("city") or "").strip()
     state = (req.get("state") or "").strip()
-    capacity = _num(req.get("capacity"), int)
-    shows = _num(req.get("shows"), int)
+    capacity = _num(req.get("capacity"), int, positive=True)
+    shows = _num(req.get("shows"), int, positive=True)
     verified = bool(req.get("verified_fan"))
 
     window = req.get("news_window") or "month"

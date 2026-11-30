@@ -214,6 +214,10 @@ def estimate_show(
     shows: int | None = None,
     verified_fan: bool = False,
 ) -> ShowEstimate | None:
+    if capacity is not None and capacity <= 0:
+        raise ValueError("capacity must be greater than zero")
+    if shows is not None and shows <= 0:
+        raise ValueError("shows must be greater than zero")
     fans = fan_base(data, p)
     if not fans:
         return None
