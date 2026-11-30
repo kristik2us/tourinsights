@@ -1,6 +1,9 @@
 """Local web UI: enter artist / venue / city / state and download the stats as CSV or JSON."""
 
 import argparse
+import base64
+import hmac
+import ipaddress
 import json
 import threading
 from concurrent.futures import ThreadPoolExecutor
@@ -28,6 +31,20 @@ def _get_clients() -> dict:
         if _clients is None:
             _clients = clients_from_env()
         return _clients
+
+
+def _is_loopback_host(host: str) -> bool:
+    if host.casefold() == "localhost":
+        return True
+    try:
+        return ipaddress.ip_address(host).is_loopback
+    except ValueError:
+        return False
+
+
+def _validate_demo_password(host: str, password: str | None) -> None:
+    if not password and not _is_loopback_host(host):
+        raise ValueError("MUSICSTATS_DEMO_PASSWORD is required when binding to a non-loopback host")
 
 
 def _num(v, cast=float, *, positive=False):
@@ -161,6 +178,7 @@ def analyze(req: dict, params: Params, clients: dict) -> dict:
 
 class Handler(BaseHTTPRequestHandler):
     params: Params
+    demo_password: str | None = None
 
     def _send(self, code: int, body: bytes, ctype: str):
         self.send_response(code)
@@ -174,7 +192,34 @@ class Handler(BaseHTTPRequestHandler):
     def _json(self, code: int, obj):
         self._send(code, json.dumps(obj).encode(), "application/json")
 
+    def _authorized(self) -> bool:
+        if self.demo_password is None:
+            return True
+        scheme, separator, token = self.headers.get("Authorization", "").partition(" ")
+        if not separator or scheme.casefold() != "basic":
+            return False
+        try:
+            credentials = base64.b64decode(token, validate=True).decode("utf-8")
+        except (ValueError, UnicodeDecodeError):
+            return False
+        _, separator, password = credentials.partition(":")
+        return bool(separator) and hmac.compare_digest(
+            password.encode("utf-8"), self.demo_password.encode("utf-8")
+        )
+
+    def _require_auth(self) -> bool:
+        if self._authorized():
+            return True
+        self.send_response(401)
+        self.send_header("WWW-Authenticate", 'Basic realm="musicstats demo", charset="UTF-8"')
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", "0")
+        self.end_headers()
+        return False
+
     def do_GET(self):
+        if not self._require_auth():
+            return
         if self.path in ("/", "/index.html"):
             self._send(200, (STATIC / "index.html").read_bytes(), "text/html; charset=utf-8")
         elif self.path == "/api/status":
@@ -183,6 +228,8 @@ class Handler(BaseHTTPRequestHandler):
             self._json(404, {"error": "not found"})
 
     def do_POST(self):
+        if not self._require_auth():
+            return
         if self.path != "/api/analyze":
             return self._json(404, {"error": "not found"})
         length = int(self.headers.get("Content-Length") or 0)
@@ -207,6 +254,12 @@ def main(argv=None):
     ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--calibration", default=str(config.DEFAULT_CALIBRATION))
     args = ap.parse_args(argv)
+    demo_password = config.get("MUSICSTATS_DEMO_PASSWORD")
+    try:
+        _validate_demo_password(args.host, demo_password)
+    except ValueError as e:
+        ap.error(str(e))
+    Handler.demo_password = demo_password
     Handler.params = Params.load(args.calibration)
     server = ThreadingHTTPServer((args.host, args.port), Handler)
     print(f"musicstats web UI at http://{args.host}:{args.port}  (sources: {', '.join(sorted(_get_clients())) or 'none - manual mode'})")

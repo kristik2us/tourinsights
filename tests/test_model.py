@@ -1,8 +1,12 @@
 import atexit
+import base64
+import http.client
 import os
 import shutil
 import tempfile
+import threading
 import unittest
+from http.server import ThreadingHTTPServer
 
 # Keep tests off the real disk cache.
 os.environ["MUSICSTATS_CACHE_DIR"] = tempfile.mkdtemp(prefix="musicstats-test-")
@@ -118,6 +122,70 @@ class WebTests(unittest.TestCase):
             web.analyze({"artist": "x", "capacity": "0"}, Params(), {})
         with self.assertRaises(ValueError):
             web.analyze({"artist": "x", "shows": "0"}, Params(), {})
+
+    def test_public_bind_requires_demo_password(self):
+        from musicstats.web import _validate_demo_password
+
+        _validate_demo_password("127.0.0.1", None)
+        _validate_demo_password("localhost", None)
+        with self.assertRaisesRegex(ValueError, "MUSICSTATS_DEMO_PASSWORD"):
+            _validate_demo_password("0.0.0.0", None)
+        _validate_demo_password("0.0.0.0", "long-enough-demo-password")
+
+
+class WebAuthTests(unittest.TestCase):
+    def test_password_protects_ui_and_api(self):
+        from unittest import mock
+        from musicstats import web
+
+        old_password = web.Handler.demo_password
+        web.Handler.demo_password = "test-demo-password"
+        server = ThreadingHTTPServer(("127.0.0.1", 0), web.Handler)
+        thread = threading.Thread(target=server.serve_forever)
+        thread.start()
+        try:
+            conn = http.client.HTTPConnection(*server.server_address)
+            conn.request("GET", "/")
+            response = conn.getresponse()
+            self.assertEqual(response.status, 401)
+            self.assertIn("Basic", response.getheader("WWW-Authenticate"))
+            response.read()
+
+            auth = base64.b64encode(b"guest:test-demo-password").decode("ascii")
+            with mock.patch.object(web, "_get_clients", return_value={}):
+                conn.request("GET", "/api/status", headers={"Authorization": f"Basic {auth}"})
+                response = conn.getresponse()
+                self.assertEqual(response.status, 200)
+                self.assertEqual(response.read(), b'{"sources_enabled": []}')
+
+            conn.close()
+        finally:
+            server.shutdown()
+            thread.join()
+            server.server_close()
+            web.Handler.demo_password = old_password
+
+    def test_rejects_wrong_password(self):
+        from musicstats import web
+
+        old_password = web.Handler.demo_password
+        web.Handler.demo_password = "test-demo-password"
+        server = ThreadingHTTPServer(("127.0.0.1", 0), web.Handler)
+        thread = threading.Thread(target=server.serve_forever)
+        thread.start()
+        try:
+            conn = http.client.HTTPConnection(*server.server_address)
+            auth = base64.b64encode(b"guest:wrong-password").decode("ascii")
+            conn.request("GET", "/api/status", headers={"Authorization": f"Basic {auth}"})
+            response = conn.getresponse()
+            self.assertEqual(response.status, 401)
+            response.read()
+            conn.close()
+        finally:
+            server.shutdown()
+            thread.join()
+            server.server_close()
+            web.Handler.demo_password = old_password
 
 
 class WikipediaTests(unittest.TestCase):
