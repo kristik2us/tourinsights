@@ -1,0 +1,7 @@
+artist,spotify_popularity,spotify_followers,lastfm_listeners,lastfm_playcount,capacity,shows,verified_fan,presale_sold_out,onsale_sold_out,observed_sessions,observed_bot_percent
+Hist A,95,90000000,5000000,2000000000,55000,40,true,1,1,,
+Hist B,82,20000000,2800000,300000000,17000,35,false,1,1,,
+Hist C,70,4000000,1200000,60000000,15000,30,false,0,1,,
+Hist D,58,700000,500000,15000000,15000,25,false,0,0,,
+Hist E,50,200000,150000,3000000,2500,20,false,0,0,,
+Hist F,65,1500000,800000,30000000,2000,25,false,1,1,,

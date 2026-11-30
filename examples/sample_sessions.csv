@@ -1,0 +1,591 @@
+session_id,ip,user_agent,asn_type,requests,duration_s,js_challenge_passed,pointer_events,fingerprint
+b136,45.83.12.17,Mozilla/5.0 Chrome/120.0,datacenter,2402,142,true,0,fp-bot1
+h203,73.116.23.6,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,1281,true,93,fp-h203
+h31,73.11.105.244,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,28,420,true,179,fp-h31
+h196,73.82.142.174,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,465,true,70,fp-h196
+h195,73.121.163.96,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,492,true,106,fp-h195
+h373,73.203.232.163,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,190,true,167,fp-h373
+b88,45.83.12.29,Mozilla/5.0 Chrome/120.0,datacenter,934,532,true,0,fp-bot1
+h387,73.55.115.254,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,31,810,true,174,fp-h387
+h145,73.210.126.208,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,889,true,11,fp-h145
+b145,45.83.12.26,python-requests/2.31,datacenter,793,198,true,0,fp-bot1
+h250,73.151.237.6,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,1356,true,191,fp-h250
+h391,73.56.194.219,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,709,true,188,fp-h391
+b18,45.83.12.19,Mozilla/5.0 Chrome/120.0,datacenter,2308,538,true,0,fp-bot0
+r32,98.32.4.33,Mozilla/5.0 Chrome/120.0,residential,551,300,true,0,fp-resi-proxy
+h264,73.112.200.119,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,15,384,true,20,fp-h264
+h63,73.151.32.29,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,11,292,true,70,fp-h63
+b51,45.83.12.22,python-requests/2.31,datacenter,361,459,false,0,fp-bot0
+r30,98.30.4.31,Mozilla/5.0 Chrome/120.0,residential,483,300,true,0,fp-resi-proxy
+r4,98.4.4.5,Mozilla/5.0 Chrome/120.0,residential,380,300,true,0,fp-resi-proxy
+h64,73.139.20.232,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,22,1667,true,36,fp-h64
+h315,73.202.238.182,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,1320,true,195,fp-h315
+h113,73.130.133.104,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1109,true,145,fp-h113
+h103,73.1.251.175,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,30,738,true,189,fp-h103
+b48,45.83.12.19,Mozilla/5.0 Chrome/120.0,datacenter,2389,277,false,0,fp-bot0
+h54,73.102.141.116,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,39,1773,true,125,fp-h54
+h322,73.41.79.81,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,6,826,true,74,fp-h322
+b146,45.83.12.27,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2844,266,false,0,fp-bot2
+b66,45.83.12.7,Mozilla/5.0 Chrome/120.0,datacenter,1573,243,false,0,fp-bot0
+h161,73.202.128.63,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,38,593,true,169,fp-h161
+h39,73.0.245.233,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,1472,true,33,fp-h39
+h220,73.194.240.121,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,5,174,true,114,fp-h220
+h143,73.158.221.23,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,520,true,98,fp-h143
+b109,45.83.12.20,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2621,472,false,0,fp-bot1
+r26,98.26.4.27,Mozilla/5.0 Chrome/120.0,residential,237,300,true,0,fp-resi-proxy
+h191,73.193.69.7,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,12,516,true,36,fp-h191
+r33,98.33.4.34,Mozilla/5.0 Chrome/120.0,residential,542,300,true,0,fp-resi-proxy
+b32,45.83.12.3,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1767,448,false,0,fp-bot2
+h379,73.140.124.189,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,39,708,true,119,fp-h379
+h74,73.97.243.63,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,11,1468,true,169,fp-h74
+h22,73.189.163.244,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,1384,true,170,fp-h22
+h215,73.133.118.165,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,12,807,true,194,fp-h215
+b67,45.83.12.8,Mozilla/5.0 Chrome/120.0,datacenter,2339,593,true,0,fp-bot1
+h49,73.225.93.156,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,472,true,39,fp-h49
+h225,73.186.102.210,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,9,1667,true,185,fp-h225
+h197,73.58.24.163,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,33,1257,true,136,fp-h197
+h361,73.93.85.27,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,1257,true,10,fp-h361
+h295,73.132.154.48,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,772,true,8,fp-h295
+h27,73.13.36.224,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,424,true,165,fp-h27
+b111,45.83.12.22,Mozilla/5.0 Chrome/120.0,datacenter,945,366,false,0,fp-bot0
+h223,73.82.176.251,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,6,183,true,13,fp-h223
+h20,73.90.77.60,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,1113,true,153,fp-h20
+h208,73.179.227.155,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,36,628,true,45,fp-h208
+h115,73.254.112.116,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,33,995,true,38,fp-h115
+h382,73.113.96.132,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,29,1319,true,104,fp-h382
+h211,73.100.72.106,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,38,1365,true,167,fp-h211
+h133,73.215.185.175,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,133,true,77,fp-h133
+h398,73.223.220.100,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,27,203,true,155,fp-h398
+h42,73.43.81.44,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,6,429,true,154,fp-h42
+h52,73.141.21.198,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,1046,true,146,fp-h52
+h364,73.91.23.70,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,1130,true,152,fp-h364
+b64,45.83.12.5,Mozilla/5.0 Chrome/120.0,datacenter,963,501,false,0,fp-bot1
+h151,73.67.254.47,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1537,true,200,fp-h151
+h317,73.32.119.102,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,38,651,true,136,fp-h317
+h177,73.203.45.147,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,28,1629,true,132,fp-h177
+b147,45.83.12.28,Mozilla/5.0 Chrome/120.0,datacenter,1752,232,true,0,fp-bot0
+h193,73.129.81.83,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,22,1790,true,119,fp-h193
+h240,73.87.194.252,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,379,true,139,fp-h240
+h119,73.173.31.128,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,377,true,178,fp-h119
+h214,73.238.41.190,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,16,582,true,29,fp-h214
+h236,73.81.145.209,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,19,1140,true,45,fp-h236
+r10,98.10.4.11,Mozilla/5.0 Chrome/120.0,residential,257,300,true,0,fp-resi-proxy
+b30,45.83.12.1,python-requests/2.31,datacenter,1566,468,true,0,fp-bot0
+r0,98.0.4.1,Mozilla/5.0 Chrome/120.0,residential,569,300,true,0,fp-resi-proxy
+h94,73.245.147.197,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,278,true,156,fp-h94
+h241,73.17.178.149,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,38,438,true,118,fp-h241
+h355,73.252.46.4,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,392,true,173,fp-h355
+b0,45.83.12.1,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1977,443,true,0,fp-bot0
+h213,73.24.244.184,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,5,888,true,114,fp-h213
+h201,73.160.0.192,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,19,425,true,77,fp-h201
+h146,73.237.32.206,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,519,true,194,fp-h146
+h125,73.234.43.142,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,1722,true,35,fp-h125
+h184,73.19.165.31,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,1246,true,163,fp-h184
+h389,73.243.137.201,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,31,331,true,4,fp-h389
+h156,73.215.255.254,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,16,599,true,37,fp-h156
+h287,73.139.176.250,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,36,1741,true,33,fp-h287
+h194,73.73.130.129,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,18,1332,true,70,fp-h194
+b8,45.83.12.9,Mozilla/5.0 Chrome/120.0,datacenter,1151,577,false,0,fp-bot2
+h269,73.143.183.63,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,1102,true,127,fp-h269
+h122,73.217.242.248,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,36,120,true,21,fp-h122
+b53,45.83.12.24,Mozilla/5.0 HeadlessChrome/120.0,datacenter,746,129,true,0,fp-bot2
+h257,73.19.128.140,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,15,1586,true,54,fp-h257
+h75,73.221.253.140,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,750,true,179,fp-h75
+h238,73.182.48.103,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,984,true,168,fp-h238
+h262,73.204.31.4,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,31,981,true,163,fp-h262
+b76,45.83.12.17,Mozilla/5.0 Chrome/120.0,datacenter,522,270,true,0,fp-bot1
+b47,45.83.12.18,Mozilla/5.0 Chrome/120.0,datacenter,1807,312,true,0,fp-bot2
+h95,73.75.169.66,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,13,145,true,126,fp-h95
+b3,45.83.12.4,Mozilla/5.0 Chrome/120.0,datacenter,2706,411,false,0,fp-bot0
+h277,73.135.214.60,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,1129,true,145,fp-h277
+b62,45.83.12.3,python-requests/2.31,datacenter,771,337,false,0,fp-bot2
+h58,73.79.187.37,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,13,1077,true,59,fp-h58
+b27,45.83.12.28,python-requests/2.31,datacenter,325,526,true,0,fp-bot0
+h210,73.121.81.15,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,1374,true,144,fp-h210
+h70,73.66.22.135,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,12,450,true,70,fp-h70
+h56,73.213.62.101,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,268,true,174,fp-h56
+h258,73.178.51.217,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,34,1228,true,55,fp-h258
+h87,73.74.22.212,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,32,1622,true,182,fp-h87
+h41,73.170.44.206,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,942,true,193,fp-h41
+h71,73.25.92.52,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1207,true,197,fp-h71
+h126,73.119.19.166,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,13,1403,true,67,fp-h126
+h233,73.46.147.44,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,1192,true,54,fp-h233
+r21,98.21.4.22,Mozilla/5.0 Chrome/120.0,residential,425,300,true,0,fp-resi-proxy
+b77,45.83.12.18,Mozilla/5.0 Chrome/120.0,datacenter,2396,190,true,0,fp-bot2
+h335,73.225.122.207,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,1078,true,186,fp-h335
+b34,45.83.12.5,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1672,454,true,0,fp-bot1
+b121,45.83.12.2,Mozilla/5.0 Chrome/120.0,datacenter,1100,540,false,0,fp-bot1
+h340,73.92.231.142,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,33,425,true,71,fp-h340
+b86,45.83.12.27,Mozilla/5.0 HeadlessChrome/120.0,datacenter,881,306,true,0,fp-bot2
+h356,73.136.127.48,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,28,195,true,44,fp-h356
+h346,73.199.148.107,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,1607,true,78,fp-h346
+r36,98.36.4.37,Mozilla/5.0 Chrome/120.0,residential,501,300,true,0,fp-resi-proxy
+b103,45.83.12.14,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1513,436,false,0,fp-bot1
+h280,73.254.151.216,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,992,true,110,fp-h280
+h48,73.215.66.137,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,38,1165,true,7,fp-h48
+h352,73.253.140.45,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,13,1374,true,174,fp-h352
+b119,45.83.12.30,Mozilla/5.0 Chrome/120.0,datacenter,1022,228,true,0,fp-bot2
+h88,73.71.8.212,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,19,294,true,10,fp-h88
+b138,45.83.12.19,Mozilla/5.0 Chrome/120.0,datacenter,2555,579,false,0,fp-bot0
+b116,45.83.12.27,Mozilla/5.0 Chrome/120.0,datacenter,2394,495,false,0,fp-bot2
+h1,73.187.29.233,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,18,196,true,25,fp-h1
+r29,98.29.4.30,Mozilla/5.0 Chrome/120.0,residential,276,300,true,0,fp-resi-proxy
+h265,73.98.240.165,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,19,1788,true,40,fp-h265
+h392,73.180.149.91,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,38,1257,true,155,fp-h392
+h99,73.234.39.210,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,33,670,true,102,fp-h99
+h227,73.17.44.212,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,324,true,36,fp-h227
+h98,73.102.159.251,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,155,true,77,fp-h98
+b137,45.83.12.18,Mozilla/5.0 Chrome/120.0,datacenter,600,510,false,0,fp-bot2
+h189,73.46.226.130,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,7,203,true,165,fp-h189
+r7,98.7.4.8,Mozilla/5.0 Chrome/120.0,residential,481,300,true,0,fp-resi-proxy
+b40,45.83.12.11,Mozilla/5.0 HeadlessChrome/120.0,datacenter,831,154,false,0,fp-bot1
+h150,73.238.197.203,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,1788,true,129,fp-h150
+b105,45.83.12.16,Mozilla/5.0 Chrome/120.0,datacenter,1571,394,true,0,fp-bot0
+b50,45.83.12.21,Mozilla/5.0 Chrome/120.0,datacenter,1876,89,false,0,fp-bot2
+h338,73.38.231.249,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,598,true,125,fp-h338
+h72,73.105.148.115,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,16,674,true,91,fp-h72
+b63,45.83.12.4,Mozilla/5.0 Chrome/120.0,datacenter,465,474,false,0,fp-bot0
+h290,73.25.204.77,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,215,true,51,fp-h290
+b82,45.83.12.23,Mozilla/5.0 Chrome/120.0,datacenter,1572,200,false,0,fp-bot1
+h83,73.102.127.130,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,661,true,25,fp-h83
+h230,73.188.164.197,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,37,1095,true,76,fp-h230
+h159,73.133.101.113,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,16,622,true,63,fp-h159
+h246,73.52.84.247,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,906,true,41,fp-h246
+h273,73.150.128.156,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,598,true,50,fp-h273
+h276,73.109.40.190,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,12,1256,true,33,fp-h276
+h190,73.66.42.237,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,283,true,16,fp-h190
+h130,73.120.126.8,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,233,true,8,fp-h130
+b35,45.83.12.6,python-requests/2.31,datacenter,2967,127,false,0,fp-bot2
+h245,73.178.82.61,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,649,true,189,fp-h245
+h17,73.126.203.101,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,460,true,117,fp-h17
+h323,73.10.48.9,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,36,1321,true,148,fp-h323
+b81,45.83.12.22,python-requests/2.31,datacenter,1986,154,false,0,fp-bot0
+h293,73.89.51.170,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,983,true,28,fp-h293
+b68,45.83.12.9,python-requests/2.31,datacenter,2656,417,false,0,fp-bot2
+h266,73.180.211.120,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,40,1450,true,35,fp-h266
+h18,73.205.142.227,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,1246,true,74,fp-h18
+b83,45.83.12.24,Mozilla/5.0 Chrome/120.0,datacenter,2292,554,false,0,fp-bot2
+h296,73.220.27.128,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,38,200,true,33,fp-h296
+h399,73.179.231.243,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,9,1195,true,61,fp-h399
+h19,73.212.183.175,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,19,429,true,24,fp-h19
+h259,73.243.8.164,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,38,822,true,108,fp-h259
+h224,73.70.21.179,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,254,true,154,fp-h224
+h135,73.118.238.57,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,23,343,true,162,fp-h135
+r16,98.16.4.17,Mozilla/5.0 Chrome/120.0,residential,298,300,true,0,fp-resi-proxy
+h260,73.233.107.254,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,30,1172,true,198,fp-h260
+h139,73.160.57.21,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,510,true,50,fp-h139
+h384,73.251.138.73,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,23,236,true,200,fp-h384
+b26,45.83.12.27,Mozilla/5.0 HeadlessChrome/120.0,datacenter,480,223,false,0,fp-bot2
+b24,45.83.12.25,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1201,465,false,0,fp-bot0
+b91,45.83.12.2,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1450,371,false,0,fp-bot1
+h57,73.123.219.19,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1725,true,34,fp-h57
+h263,73.180.135.28,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1638,true,105,fp-h263
+h0,73.165.77.102,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,9,1217,true,27,fp-h0
+h303,73.255.235.172,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,1588,true,11,fp-h303
+b115,45.83.12.26,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1825,62,false,0,fp-bot1
+b120,45.83.12.1,python-requests/2.31,datacenter,317,513,true,0,fp-bot0
+h390,73.210.60.128,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,975,true,74,fp-h390
+b96,45.83.12.7,python-requests/2.31,datacenter,2288,145,true,0,fp-bot0
+h344,73.29.108.144,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,23,364,true,68,fp-h344
+b122,45.83.12.3,Mozilla/5.0 Chrome/120.0,datacenter,1625,589,true,0,fp-bot2
+h81,73.125.17.248,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,18,850,true,49,fp-h81
+h12,73.20.39.196,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,25,816,true,180,fp-h12
+h5,73.148.214.37,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,12,1289,true,81,fp-h5
+r27,98.27.4.28,Mozilla/5.0 Chrome/120.0,residential,332,300,true,0,fp-resi-proxy
+h26,73.52.0.146,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,39,327,true,96,fp-h26
+b108,45.83.12.19,python-requests/2.31,datacenter,1280,119,false,0,fp-bot0
+h309,73.170.7.213,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1317,true,112,fp-h309
+b142,45.83.12.23,python-requests/2.31,datacenter,2834,118,true,0,fp-bot1
+h59,73.48.203.227,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,15,1487,true,60,fp-h59
+h272,73.176.7.169,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,18,267,true,170,fp-h272
+h357,73.190.2.92,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,33,1176,true,21,fp-h357
+b41,45.83.12.12,python-requests/2.31,datacenter,2531,190,true,0,fp-bot2
+b84,45.83.12.25,Mozilla/5.0 Chrome/120.0,datacenter,1290,66,true,0,fp-bot0
+b104,45.83.12.15,Mozilla/5.0 Chrome/120.0,datacenter,2452,232,false,0,fp-bot2
+h302,73.95.25.94,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,720,true,163,fp-h302
+h381,73.155.244.121,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,6,616,true,88,fp-h381
+b97,45.83.12.8,Mozilla/5.0 Chrome/120.0,datacenter,2608,330,false,0,fp-bot1
+b5,45.83.12.6,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1572,584,false,0,fp-bot2
+h60,73.82.220.132,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,982,true,53,fp-h60
+b143,45.83.12.24,Mozilla/5.0 HeadlessChrome/120.0,datacenter,493,441,false,0,fp-bot2
+h8,73.218.160.120,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,34,860,true,79,fp-h8
+h85,73.155.119.22,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,38,1657,true,42,fp-h85
+h218,73.86.133.232,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,446,true,194,fp-h218
+h366,73.116.116.38,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,34,1648,true,104,fp-h366
+h170,73.208.51.204,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,40,436,true,166,fp-h170
+b9,45.83.12.10,python-requests/2.31,datacenter,1047,121,false,0,fp-bot0
+b92,45.83.12.3,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1565,518,false,0,fp-bot2
+h106,73.6.148.65,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,9,924,true,102,fp-h106
+b65,45.83.12.6,python-requests/2.31,datacenter,939,449,false,0,fp-bot2
+r20,98.20.4.21,Mozilla/5.0 Chrome/120.0,residential,497,300,true,0,fp-resi-proxy
+b22,45.83.12.23,Mozilla/5.0 Chrome/120.0,datacenter,558,417,false,0,fp-bot1
+h394,73.94.155.206,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,1298,true,99,fp-h394
+h43,73.238.74.157,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,35,1466,true,92,fp-h43
+b101,45.83.12.12,Mozilla/5.0 Chrome/120.0,datacenter,1307,140,false,0,fp-bot2
+b28,45.83.12.29,python-requests/2.31,datacenter,2768,318,true,0,fp-bot1
+b123,45.83.12.4,python-requests/2.31,datacenter,2490,218,true,0,fp-bot0
+h247,73.75.154.188,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,680,true,53,fp-h247
+h283,73.73.17.55,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,13,813,true,27,fp-h283
+h324,73.109.133.237,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,318,true,117,fp-h324
+b114,45.83.12.25,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2100,550,false,0,fp-bot0
+b60,45.83.12.1,Mozilla/5.0 Chrome/120.0,datacenter,2194,314,true,0,fp-bot0
+h261,73.62.182.164,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,681,true,100,fp-h261
+h38,73.52.116.121,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,538,true,126,fp-h38
+h380,73.113.197.52,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,28,1063,true,143,fp-h380
+h206,73.7.124.182,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,33,316,true,19,fp-h206
+h386,73.31.198.214,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,27,1626,true,198,fp-h386
+h175,73.58.46.104,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,28,1063,true,200,fp-h175
+r22,98.22.4.23,Mozilla/5.0 Chrome/120.0,residential,258,300,true,0,fp-resi-proxy
+h35,73.116.102.133,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,27,1617,true,10,fp-h35
+h242,73.165.86.119,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,1306,true,62,fp-h242
+b61,45.83.12.2,python-requests/2.31,datacenter,2875,160,false,0,fp-bot1
+h326,73.193.42.8,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,1261,true,97,fp-h326
+h112,73.65.87.121,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,697,true,79,fp-h112
+r15,98.15.4.16,Mozilla/5.0 Chrome/120.0,residential,381,300,true,0,fp-resi-proxy
+h198,73.53.129.138,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,662,true,99,fp-h198
+b46,45.83.12.17,python-requests/2.31,datacenter,836,327,true,0,fp-bot1
+b52,45.83.12.23,Mozilla/5.0 Chrome/120.0,datacenter,1025,297,true,0,fp-bot1
+h92,73.33.242.65,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,600,true,189,fp-h92
+h188,73.204.54.18,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,27,1001,true,96,fp-h188
+h252,73.215.117.171,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,19,1511,true,49,fp-h252
+b16,45.83.12.17,Mozilla/5.0 HeadlessChrome/120.0,datacenter,942,590,false,0,fp-bot1
+h53,73.14.32.114,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,1361,true,134,fp-h53
+h200,73.90.24.76,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,21,755,true,166,fp-h200
+h305,73.159.84.246,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,767,true,97,fp-h305
+b69,45.83.12.10,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2984,353,false,0,fp-bot0
+h148,73.134.162.237,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,127,true,187,fp-h148
+b72,45.83.12.13,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1715,148,true,0,fp-bot0
+h231,73.15.211.8,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,38,1703,true,28,fp-h231
+b57,45.83.12.28,python-requests/2.31,datacenter,1952,535,false,0,fp-bot0
+h378,73.63.67.227,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,31,1302,true,76,fp-h378
+h127,73.223.57.26,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1194,true,152,fp-h127
+b4,45.83.12.5,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1785,385,true,0,fp-bot1
+b19,45.83.12.20,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2962,72,true,0,fp-bot1
+h354,73.208.28.133,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,697,true,166,fp-h354
+h45,73.71.222.253,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,18,177,true,67,fp-h45
+b38,45.83.12.9,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2084,95,true,0,fp-bot2
+h153,73.40.101.101,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,20,955,true,19,fp-h153
+b20,45.83.12.21,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1275,422,true,0,fp-bot2
+h136,73.253.95.230,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,36,974,true,173,fp-h136
+r35,98.35.4.36,Mozilla/5.0 Chrome/120.0,residential,273,300,true,0,fp-resi-proxy
+h374,73.136.139.161,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,7,1392,true,28,fp-h374
+h110,73.204.104.185,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,1619,true,108,fp-h110
+h304,73.5.31.4,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,10,916,true,82,fp-h304
+h152,73.77.120.84,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,861,true,155,fp-h152
+b117,45.83.12.28,python-requests/2.31,datacenter,594,116,true,0,fp-bot0
+h217,73.135.151.165,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,1159,true,6,fp-h217
+h166,73.179.111.10,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,409,true,14,fp-h166
+r14,98.14.4.15,Mozilla/5.0 Chrome/120.0,residential,330,300,true,0,fp-resi-proxy
+h181,73.82.113.159,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,1088,true,49,fp-h181
+h118,73.211.196.106,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,18,891,true,72,fp-h118
+b33,45.83.12.4,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1490,465,true,0,fp-bot0
+h222,73.39.87.38,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,6,349,true,30,fp-h222
+r13,98.13.4.14,Mozilla/5.0 Chrome/120.0,residential,324,300,true,0,fp-resi-proxy
+b102,45.83.12.13,Mozilla/5.0 Chrome/120.0,datacenter,413,85,true,0,fp-bot0
+h128,73.98.198.67,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,141,true,140,fp-h128
+h15,73.197.177.6,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,27,464,true,159,fp-h15
+h114,73.201.61.43,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,9,545,true,131,fp-h114
+h289,73.44.20.103,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,30,1236,true,149,fp-h289
+h209,73.0.22.16,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,6,951,true,50,fp-h209
+h192,73.251.147.245,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,19,254,true,92,fp-h192
+b7,45.83.12.8,Mozilla/5.0 Chrome/120.0,datacenter,2023,220,true,0,fp-bot1
+b118,45.83.12.29,python-requests/2.31,datacenter,556,509,false,0,fp-bot1
+h329,73.201.93.115,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,601,true,187,fp-h329
+r23,98.23.4.24,Mozilla/5.0 Chrome/120.0,residential,210,300,true,0,fp-resi-proxy
+b13,45.83.12.14,Mozilla/5.0 Chrome/120.0,datacenter,420,261,false,0,fp-bot1
+b90,45.83.12.1,python-requests/2.31,datacenter,2293,271,false,0,fp-bot0
+b25,45.83.12.26,python-requests/2.31,datacenter,523,304,false,0,fp-bot1
+h55,73.126.132.237,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,17,1036,true,38,fp-h55
+h385,73.11.81.142,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,27,1021,true,171,fp-h385
+b12,45.83.12.13,python-requests/2.31,datacenter,1928,160,false,0,fp-bot0
+b10,45.83.12.11,python-requests/2.31,datacenter,2634,103,true,0,fp-bot1
+h235,73.94.253.152,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,653,true,150,fp-h235
+h199,73.188.74.93,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,1025,true,61,fp-h199
+h377,73.137.43.120,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,39,423,true,115,fp-h377
+h109,73.223.161.49,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,179,true,197,fp-h109
+h255,73.247.233.6,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,31,1181,true,175,fp-h255
+h226,73.196.54.64,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,18,349,true,11,fp-h226
+h124,73.114.79.39,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,11,1598,true,182,fp-h124
+h179,73.34.55.99,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,737,true,35,fp-h179
+h325,73.67.130.216,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,531,true,49,fp-h325
+h270,73.219.43.169,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,740,true,101,fp-h270
+h82,73.0.171.98,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,691,true,131,fp-h82
+h90,73.25.9.161,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,20,1122,true,70,fp-h90
+r28,98.28.4.29,Mozilla/5.0 Chrome/120.0,residential,294,300,true,0,fp-resi-proxy
+h187,73.250.238.61,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,487,true,124,fp-h187
+h310,73.126.192.100,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,19,1773,true,118,fp-h310
+h351,73.89.100.154,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,1366,true,190,fp-h351
+h93,73.105.118.190,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,36,903,true,22,fp-h93
+h359,73.195.31.75,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,36,1034,true,134,fp-h359
+h104,73.72.213.89,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,367,true,87,fp-h104
+b37,45.83.12.8,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2212,350,true,0,fp-bot1
+h278,73.29.247.120,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,36,624,true,130,fp-h278
+h30,73.52.175.190,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,1537,true,44,fp-h30
+h62,73.234.225.181,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,798,true,135,fp-h62
+h68,73.45.133.22,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,19,256,true,70,fp-h68
+h319,73.98.47.47,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,1303,true,147,fp-h319
+b11,45.83.12.12,Mozilla/5.0 HeadlessChrome/120.0,datacenter,311,374,false,0,fp-bot2
+h367,73.84.9.241,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,31,1342,true,157,fp-h367
+h205,73.154.68.53,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,444,true,37,fp-h205
+h116,73.98.124.24,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,1258,true,26,fp-h116
+r3,98.3.4.4,Mozilla/5.0 Chrome/120.0,residential,509,300,true,0,fp-resi-proxy
+b107,45.83.12.18,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1809,199,true,0,fp-bot2
+b149,45.83.12.30,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1280,441,true,0,fp-bot2
+h51,73.247.54.227,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,8,628,true,51,fp-h51
+b126,45.83.12.7,python-requests/2.31,datacenter,2269,200,true,0,fp-bot0
+h285,73.145.222.88,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,1254,true,16,fp-h285
+h4,73.203.25.250,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,1260,true,37,fp-h4
+b85,45.83.12.26,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2925,419,true,0,fp-bot1
+h67,73.93.217.230,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,22,154,true,165,fp-h67
+h140,73.239.16.80,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,799,true,116,fp-h140
+b21,45.83.12.22,Mozilla/5.0 HeadlessChrome/120.0,datacenter,434,333,false,0,fp-bot0
+h267,73.240.181.201,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,22,1562,true,99,fp-h267
+b135,45.83.12.16,Mozilla/5.0 Chrome/120.0,datacenter,2176,291,false,0,fp-bot0
+b134,45.83.12.15,Mozilla/5.0 Chrome/120.0,datacenter,1330,561,false,0,fp-bot2
+h286,73.148.149.91,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,30,803,true,131,fp-h286
+b100,45.83.12.11,python-requests/2.31,datacenter,672,352,true,0,fp-bot1
+h281,73.38.92.164,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,6,162,true,159,fp-h281
+h333,73.152.225.195,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,783,true,98,fp-h333
+h158,73.62.150.76,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,22,883,true,68,fp-h158
+b130,45.83.12.11,python-requests/2.31,datacenter,2470,306,true,0,fp-bot1
+h16,73.59.252.16,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,23,384,true,192,fp-h16
+h244,73.154.79.186,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,20,1601,true,86,fp-h244
+h132,73.217.189.59,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,1545,true,89,fp-h132
+h316,73.4.197.118,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,10,1218,true,93,fp-h316
+h117,73.163.122.95,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,161,true,194,fp-h117
+h169,73.39.104.9,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,40,1110,true,19,fp-h169
+b23,45.83.12.24,python-requests/2.31,datacenter,2855,454,false,0,fp-bot2
+b39,45.83.12.10,Mozilla/5.0 Chrome/120.0,datacenter,403,409,false,0,fp-bot0
+h336,73.99.18.41,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,9,1387,true,98,fp-h336
+h78,73.28.43.171,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,1493,true,75,fp-h78
+h284,73.187.174.122,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,40,1698,true,56,fp-h284
+h301,73.241.9.71,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,20,1043,true,190,fp-h301
+h348,73.226.0.203,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,23,500,true,95,fp-h348
+r39,98.39.4.40,Mozilla/5.0 Chrome/120.0,residential,553,300,true,0,fp-resi-proxy
+h176,73.83.66.4,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,40,411,true,167,fp-h176
+r11,98.11.4.12,Mozilla/5.0 Chrome/120.0,residential,217,300,true,0,fp-resi-proxy
+h185,73.156.215.79,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,20,991,true,102,fp-h185
+h183,73.63.76.64,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,1271,true,196,fp-h183
+b144,45.83.12.25,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2734,278,true,0,fp-bot0
+h271,73.29.43.212,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,25,1725,true,38,fp-h271
+b89,45.83.12.30,Mozilla/5.0 HeadlessChrome/120.0,datacenter,768,356,false,0,fp-bot2
+h107,73.39.184.237,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,22,218,true,74,fp-h107
+h79,73.124.150.12,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,16,442,true,71,fp-h79
+h9,73.127.92.179,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,1296,true,79,fp-h9
+h47,73.214.67.16,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,1476,true,152,fp-h47
+h80,73.228.1.68,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,1240,true,85,fp-h80
+h168,73.167.209.174,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,16,1391,true,82,fp-h168
+h370,73.27.166.133,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,27,630,true,111,fp-h370
+h363,73.237.122.180,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,11,838,true,27,fp-h363
+h314,73.195.102.202,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1362,true,17,fp-h314
+r5,98.5.4.6,Mozilla/5.0 Chrome/120.0,residential,251,300,true,0,fp-resi-proxy
+h28,73.129.177.155,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,371,true,32,fp-h28
+h160,73.78.144.227,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,17,788,true,19,fp-h160
+h334,73.131.199.32,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,897,true,46,fp-h334
+b127,45.83.12.8,python-requests/2.31,datacenter,2472,88,false,0,fp-bot1
+r24,98.24.4.25,Mozilla/5.0 Chrome/120.0,residential,449,300,true,0,fp-resi-proxy
+b6,45.83.12.7,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2986,361,true,0,fp-bot0
+r2,98.2.4.3,Mozilla/5.0 Chrome/120.0,residential,222,300,true,0,fp-resi-proxy
+h237,73.56.41.126,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,11,1406,true,86,fp-h237
+r38,98.38.4.39,Mozilla/5.0 Chrome/120.0,residential,475,300,true,0,fp-resi-proxy
+b42,45.83.12.13,python-requests/2.31,datacenter,1283,223,true,0,fp-bot0
+h306,73.224.240.174,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,1752,true,32,fp-h306
+h253,73.63.232.111,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,1406,true,182,fp-h253
+h171,73.46.83.102,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,31,700,true,173,fp-h171
+h313,73.255.177.137,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,39,1253,true,127,fp-h313
+b49,45.83.12.20,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2401,153,true,0,fp-bot1
+r12,98.12.4.13,Mozilla/5.0 Chrome/120.0,residential,545,300,true,0,fp-resi-proxy
+h23,73.27.233.231,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,30,935,true,105,fp-h23
+h212,73.212.89.131,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,9,734,true,163,fp-h212
+b31,45.83.12.2,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1296,149,false,0,fp-bot1
+b56,45.83.12.27,python-requests/2.31,datacenter,816,468,true,0,fp-bot2
+h172,73.157.213.245,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1646,true,148,fp-h172
+h347,73.73.8.114,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,26,1166,true,38,fp-h347
+h312,73.21.147.214,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,680,true,143,fp-h312
+b99,45.83.12.10,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2524,389,false,0,fp-bot0
+b58,45.83.12.29,python-requests/2.31,datacenter,1022,90,true,0,fp-bot1
+h332,73.74.162.194,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,1506,true,194,fp-h332
+h13,73.179.254.149,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,9,311,true,72,fp-h13
+h383,73.6.180.42,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,1260,true,86,fp-h383
+h167,73.104.130.10,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,18,1788,true,5,fp-h167
+h164,73.61.25.49,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,17,273,true,98,fp-h164
+h108,73.52.26.214,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,630,true,71,fp-h108
+r37,98.37.4.38,Mozilla/5.0 Chrome/120.0,residential,328,300,true,0,fp-resi-proxy
+h165,73.91.229.155,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,336,true,166,fp-h165
+h327,73.234.249.243,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,30,365,true,183,fp-h327
+h7,73.32.30.159,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,36,1513,true,139,fp-h7
+h328,73.46.131.82,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,19,1432,true,25,fp-h328
+h274,73.231.177.201,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,18,944,true,139,fp-h274
+h138,73.72.212.14,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,16,925,true,118,fp-h138
+h96,73.31.248.69,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,18,1503,true,128,fp-h96
+h2,73.222.214.18,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,1248,true,111,fp-h2
+b106,45.83.12.17,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2951,424,true,0,fp-bot1
+r25,98.25.4.26,Mozilla/5.0 Chrome/120.0,residential,256,300,true,0,fp-resi-proxy
+b80,45.83.12.21,Mozilla/5.0 HeadlessChrome/120.0,datacenter,543,232,true,0,fp-bot2
+h294,73.6.188.224,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1271,true,184,fp-h294
+b17,45.83.12.18,Mozilla/5.0 HeadlessChrome/120.0,datacenter,710,137,false,0,fp-bot2
+b110,45.83.12.21,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2324,493,true,0,fp-bot2
+r8,98.8.4.9,Mozilla/5.0 Chrome/120.0,residential,367,300,true,0,fp-resi-proxy
+b74,45.83.12.15,Mozilla/5.0 Chrome/120.0,datacenter,668,417,true,0,fp-bot2
+b43,45.83.12.14,python-requests/2.31,datacenter,1186,474,true,0,fp-bot1
+h307,73.185.83.162,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,909,true,118,fp-h307
+h66,73.253.167.23,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,1757,true,179,fp-h66
+h29,73.249.238.123,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,295,true,39,fp-h29
+h375,73.128.62.134,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,604,true,13,fp-h375
+h123,73.200.239.249,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,20,1723,true,30,fp-h123
+h100,73.107.107.20,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,10,410,true,194,fp-h100
+h50,73.242.61.143,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,1517,true,135,fp-h50
+h331,73.14.24.67,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,35,234,true,28,fp-h331
+h256,73.93.167.200,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,1123,true,30,fp-h256
+b125,45.83.12.6,Mozilla/5.0 Chrome/120.0,datacenter,1657,364,true,0,fp-bot2
+h308,73.139.170.75,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,1393,true,169,fp-h308
+h102,73.186.118.128,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,30,170,true,43,fp-h102
+h229,73.10.179.66,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,1585,true,197,fp-h229
+b131,45.83.12.12,python-requests/2.31,datacenter,1369,176,false,0,fp-bot2
+h24,73.201.53.124,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,510,true,20,fp-h24
+h111,73.230.70.165,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,36,220,true,143,fp-h111
+h10,73.253.175.187,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,23,1367,true,21,fp-h10
+h360,73.13.68.6,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,578,true,161,fp-h360
+h121,73.228.221.245,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,6,380,true,11,fp-h121
+h137,73.28.74.237,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,556,true,9,fp-h137
+h320,73.183.206.200,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,14,624,true,14,fp-h320
+h84,73.73.204.151,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,30,166,true,79,fp-h84
+h388,73.180.71.173,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,22,1180,true,27,fp-h388
+h11,73.60.214.43,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,1121,true,110,fp-h11
+b139,45.83.12.20,Mozilla/5.0 Chrome/120.0,datacenter,2410,164,true,0,fp-bot1
+h131,73.99.255.227,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,10,646,true,61,fp-h131
+h141,73.86.55.1,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,22,285,true,92,fp-h141
+h89,73.21.68.164,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,11,891,true,118,fp-h89
+h163,73.118.229.235,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,7,721,true,62,fp-h163
+h248,73.55.54.72,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,1070,true,11,fp-h248
+b29,45.83.12.30,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1295,459,false,0,fp-bot2
+b133,45.83.12.14,python-requests/2.31,datacenter,2961,157,false,0,fp-bot1
+b44,45.83.12.15,Mozilla/5.0 Chrome/120.0,datacenter,2678,273,true,0,fp-bot2
+r9,98.9.4.10,Mozilla/5.0 Chrome/120.0,residential,508,300,true,0,fp-resi-proxy
+h219,73.167.98.226,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,1351,true,64,fp-h219
+h353,73.98.157.52,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,9,1537,true,190,fp-h353
+h396,73.166.104.249,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,172,true,15,fp-h396
+h182,73.111.21.103,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,15,905,true,94,fp-h182
+h239,73.12.190.53,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,996,true,142,fp-h239
+h180,73.22.247.81,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,296,true,185,fp-h180
+h297,73.215.207.115,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,1512,true,102,fp-h297
+h155,73.53.36.68,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,10,546,true,27,fp-h155
+h91,73.1.233.205,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,1216,true,26,fp-h91
+h299,73.241.108.230,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,994,true,4,fp-h299
+h40,73.198.102.123,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,1736,true,165,fp-h40
+b73,45.83.12.14,Mozilla/5.0 Chrome/120.0,datacenter,1912,286,true,0,fp-bot1
+h298,73.79.243.198,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,40,328,true,24,fp-h298
+b132,45.83.12.13,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1130,174,false,0,fp-bot0
+b71,45.83.12.12,Mozilla/5.0 Chrome/120.0,datacenter,755,98,true,0,fp-bot2
+h37,73.176.228.207,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,284,true,59,fp-h37
+h174,73.200.207.53,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,440,true,111,fp-h174
+r6,98.6.4.7,Mozilla/5.0 Chrome/120.0,residential,382,300,true,0,fp-resi-proxy
+r17,98.17.4.18,Mozilla/5.0 Chrome/120.0,residential,555,300,true,0,fp-resi-proxy
+h282,73.23.169.208,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,1111,true,127,fp-h282
+h292,73.75.42.55,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,1400,true,198,fp-h292
+h372,73.221.102.130,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,19,405,true,110,fp-h372
+h129,73.154.235.72,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,20,1093,true,137,fp-h129
+h157,73.213.235.159,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,39,1704,true,173,fp-h157
+h368,73.18.202.249,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,813,true,105,fp-h368
+b94,45.83.12.5,Mozilla/5.0 Chrome/120.0,datacenter,1786,356,false,0,fp-bot1
+b124,45.83.12.5,Mozilla/5.0 Chrome/120.0,datacenter,2838,143,false,0,fp-bot1
+h33,73.85.182.198,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,39,1229,true,131,fp-h33
+h300,73.4.62.253,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,18,368,true,36,fp-h300
+h86,73.199.166.185,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,701,true,188,fp-h86
+b75,45.83.12.16,python-requests/2.31,datacenter,1693,575,true,0,fp-bot0
+r34,98.34.4.35,Mozilla/5.0 Chrome/120.0,residential,394,300,true,0,fp-resi-proxy
+h395,73.118.45.211,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,1365,true,65,fp-h395
+h291,73.243.30.202,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,39,1372,true,99,fp-h291
+h202,73.221.213.132,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,390,true,128,fp-h202
+h228,73.50.104.76,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,987,true,69,fp-h228
+h207,73.74.138.103,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,5,234,true,168,fp-h207
+b148,45.83.12.29,Mozilla/5.0 Chrome/120.0,datacenter,1698,71,true,0,fp-bot1
+r1,98.1.4.2,Mozilla/5.0 Chrome/120.0,residential,450,300,true,0,fp-resi-proxy
+b45,45.83.12.16,python-requests/2.31,datacenter,2367,269,false,0,fp-bot0
+b55,45.83.12.26,Mozilla/5.0 Chrome/120.0,datacenter,1574,150,false,0,fp-bot1
+h3,73.30.63.243,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,8,1301,true,152,fp-h3
+h105,73.0.166.193,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,30,365,true,53,fp-h105
+h69,73.62.232.3,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,40,975,true,71,fp-h69
+r19,98.19.4.20,Mozilla/5.0 Chrome/120.0,residential,210,300,true,0,fp-resi-proxy
+h178,73.87.74.90,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,15,1187,true,46,fp-h178
+h120,73.110.47.70,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,938,true,168,fp-h120
+b14,45.83.12.15,python-requests/2.31,datacenter,2566,332,false,0,fp-bot2
+h249,73.6.204.219,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,19,1144,true,164,fp-h249
+h376,73.147.57.79,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,15,366,true,18,fp-h376
+b93,45.83.12.4,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1629,515,true,0,fp-bot0
+h330,73.113.88.10,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,27,241,true,144,fp-h330
+h345,73.103.186.111,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,20,607,true,27,fp-h345
+h61,73.182.163.24,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,6,812,true,144,fp-h61
+h342,73.151.171.206,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,1125,true,30,fp-h342
+b15,45.83.12.16,Mozilla/5.0 Chrome/120.0,datacenter,1113,480,false,0,fp-bot0
+h358,73.61.182.183,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,1715,true,185,fp-h358
+h251,73.207.2.190,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,32,1555,true,149,fp-h251
+b128,45.83.12.9,Mozilla/5.0 HeadlessChrome/120.0,datacenter,2132,147,false,0,fp-bot2
+h349,73.222.20.234,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,18,686,true,149,fp-h349
+h311,73.145.0.83,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,22,985,true,43,fp-h311
+h73,73.9.128.10,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,6,1621,true,132,fp-h73
+h144,73.228.98.83,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,182,true,164,fp-h144
+h243,73.64.171.119,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,37,512,true,71,fp-h243
+h288,73.169.98.82,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,13,1321,true,165,fp-h288
+h371,73.5.186.28,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,16,261,true,86,fp-h371
+h101,73.134.184.34,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,37,692,true,31,fp-h101
+b36,45.83.12.7,python-requests/2.31,datacenter,1738,310,true,0,fp-bot0
+h204,73.155.54.134,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,39,579,true,108,fp-h204
+h97,73.148.146.119,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,1691,true,33,fp-h97
+h34,73.168.114.157,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,20,1795,true,105,fp-h34
+h142,73.215.63.144,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,850,true,199,fp-h142
+h365,73.143.56.32,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,30,400,true,141,fp-h365
+h268,73.129.218.174,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,35,125,true,187,fp-h268
+b112,45.83.12.23,Mozilla/5.0 HeadlessChrome/120.0,datacenter,1231,227,false,0,fp-bot1
+h65,73.216.132.104,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,39,1174,true,149,fp-h65
+b141,45.83.12.22,Mozilla/5.0 Chrome/120.0,datacenter,2246,155,false,0,fp-bot0
+h393,73.196.164.2,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,1029,true,79,fp-h393
+h279,73.84.3.42,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,34,1545,true,147,fp-h279
+h147,73.32.173.93,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,1383,true,14,fp-h147
+h149,73.33.12.212,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,11,1093,true,186,fp-h149
+h46,73.108.149.129,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,651,true,142,fp-h46
+b70,45.83.12.11,Mozilla/5.0 Chrome/120.0,datacenter,2787,108,false,0,fp-bot1
+h254,73.50.214.63,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,15,632,true,111,fp-h254
+h21,73.93.134.73,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,14,978,true,139,fp-h21
+h232,73.177.240.181,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,39,1279,true,58,fp-h232
+h341,73.214.210.64,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,6,675,true,149,fp-h341
+r31,98.31.4.32,Mozilla/5.0 Chrome/120.0,residential,348,300,true,0,fp-resi-proxy
+h343,73.162.233.232,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,12,434,true,134,fp-h343
+h6,73.92.52.149,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,17,882,true,27,fp-h6
+h321,73.252.191.222,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,1415,true,121,fp-h321
+h362,73.9.49.238,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,156,true,156,fp-h362
+h397,73.131.254.77,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,24,1222,true,161,fp-h397
+b79,45.83.12.20,Mozilla/5.0 Chrome/120.0,datacenter,970,301,true,0,fp-bot1
+h339,73.59.187.37,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,19,1627,true,17,fp-h339
+b78,45.83.12.19,Mozilla/5.0 HeadlessChrome/120.0,datacenter,478,327,false,0,fp-bot0
+r18,98.18.4.19,Mozilla/5.0 Chrome/120.0,residential,428,300,true,0,fp-resi-proxy
+h173,73.182.212.107,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,28,1439,true,53,fp-h173
+h216,73.134.26.69,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,32,1524,true,136,fp-h216
+h44,73.79.67.6,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,11,1198,true,194,fp-h44
+h134,73.34.105.127,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,24,1688,true,52,fp-h134
+h318,73.164.244.130,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,17,507,true,57,fp-h318
+h221,73.119.157.203,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,30,1395,true,152,fp-h221
+b140,45.83.12.21,Mozilla/5.0 Chrome/120.0,datacenter,1905,235,false,0,fp-bot2
+h337,73.71.228.246,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,29,164,true,163,fp-h337
+h369,73.123.171.184,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,25,1789,true,105,fp-h369
+h77,73.27.66.4,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,1002,true,44,fp-h77
+b129,45.83.12.10,Mozilla/5.0 Chrome/120.0,datacenter,2671,440,true,0,fp-bot0
+h234,73.147.27.2,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,36,315,true,128,fp-h234
+b2,45.83.12.3,python-requests/2.31,datacenter,2293,471,true,0,fp-bot2
+b59,45.83.12.30,Mozilla/5.0 Chrome/120.0,datacenter,1739,482,false,0,fp-bot2
+h162,73.51.237.254,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,11,129,true,124,fp-h162
+b87,45.83.12.28,Mozilla/5.0 Chrome/120.0,datacenter,783,494,false,0,fp-bot0
+b1,45.83.12.2,Mozilla/5.0 Chrome/120.0,datacenter,2599,217,false,0,fp-bot1
+h186,73.188.228.129,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,16,167,true,3,fp-h186
+h76,73.110.117.88,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,13,948,true,91,fp-h76
+h36,73.14.143.121,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,17,1538,true,157,fp-h36
+h32,73.13.152.251,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,21,1181,true,96,fp-h32
+b95,45.83.12.6,Mozilla/5.0 Chrome/120.0,datacenter,594,106,false,0,fp-bot2
+b113,45.83.12.24,python-requests/2.31,datacenter,2908,471,false,0,fp-bot2
+b98,45.83.12.9,Mozilla/5.0 Chrome/120.0,datacenter,2302,504,true,0,fp-bot2
+h154,73.17.246.142,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,25,449,true,112,fp-h154
+h350,73.92.70.216,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,38,1697,true,61,fp-h350
+h25,73.106.225.42,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,26,1350,true,16,fp-h25
+h14,73.242.33.16,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,residential,33,702,true,186,fp-h14
+b54,45.83.12.25,Mozilla/5.0 Chrome/120.0,datacenter,1516,257,false,0,fp-bot0
+h275,73.85.46.172,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,mobile,24,524,true,129,fp-h275
