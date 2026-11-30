@@ -1,0 +1,2450 @@
+{
+ "_about": "Venue -> usual concert ticketer. A tour can sell through a different company. history: shows before 'until' used that ticketer. Add corrections to venue_ticketers.local.json (project root). Optional \"type\" (Stadium/Arena/Amphitheater/Theater/Club/Festival site) overrides the type guessed from the name's keywords.",
+ "venues": [
+  {
+   "name": "Crypto.com Arena",
+   "aliases": [
+    "Staples Center"
+   ],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/AXS_(company)"
+  },
+  {
+   "name": "T-Mobile Arena",
+   "aliases": [],
+   "city": "Las Vegas",
+   "state": "NV",
+   "ticketer": "AXS",
+   "confidence": "high",
+   "source": "https://www.axs.com/venues/101949/t-mobile-arena-las-vegas-tickets"
+  },
+  {
+   "name": "Michelob Ultra Arena",
+   "aliases": [
+    "Mandalay Bay Events Center"
+   ],
+   "city": "Las Vegas",
+   "state": "NV",
+   "ticketer": "AXS",
+   "confidence": "high",
+   "source": "https://access.intix.org/Full-Article/axs-and-las-vegas-aces-extend-ticketing-partnership-ahead-of-2025-season"
+  },
+  {
+   "name": "MGM Grand Garden Arena",
+   "aliases": [
+    "MGM Grand Garden"
+   ],
+   "city": "Las Vegas",
+   "state": "NV",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Resorts World Theatre",
+   "aliases": [],
+   "city": "Las Vegas",
+   "state": "NV",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "The Theatre at Virgin Hotels",
+   "aliases": [
+    "The Joint",
+    "Hard Rock Live"
+   ],
+   "city": "Las Vegas",
+   "state": "NV",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "UFC Apex",
+   "aliases": [],
+   "city": "Las Vegas",
+   "state": "NV",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Dignity Health Sports Park",
+   "aliases": [
+    "StubHub Center",
+    "Home Depot Center"
+   ],
+   "city": "Carson",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Stadium"
+  },
+  {
+   "name": "Peacock Theater",
+   "aliases": [
+    "Microsoft Theater",
+    "Nokia Theatre L.A. Live",
+    "Nokia Theatre"
+   ],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Kia Forum",
+   "aliases": [
+    "The Forum",
+    "Great Western Forum"
+   ],
+   "city": "Inglewood",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "history": [
+    {
+     "until": 2021,
+     "ticketer": "Ticketmaster"
+    }
+   ],
+   "source": "https://www.axs.com/venues/101627/kia-forum-inglewood-tickets",
+   "note": "Ticketmaster under MSG ownership; AXS after the 2020 sale (switch year approximate)",
+   "type": "Arena"
+  },
+  {
+   "name": "Shrine Auditorium",
+   "aliases": [
+    "Shrine Expo Hall"
+   ],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Greek Theatre",
+   "aliases": [
+    "The Greek Theatre"
+   ],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Fonda Theatre",
+   "aliases": [
+    "The Fonda Theatre"
+   ],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Theater"
+  },
+  {
+   "name": "The Roxy",
+   "aliases": [
+    "Roxy Theatre"
+   ],
+   "city": "West Hollywood",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "El Rey Theatre",
+   "aliases": [],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Theater"
+  },
+  {
+   "name": "The Novo",
+   "aliases": [
+    "Club Nokia"
+   ],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Theater"
+  },
+  {
+   "name": "Fox Theater Pomona",
+   "aliases": [],
+   "city": "Pomona",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Rose Bowl",
+   "aliases": [
+    "Rose Bowl Stadium"
+   ],
+   "city": "Pasadena",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Stadium"
+  },
+  {
+   "name": "Pechanga Arena",
+   "aliases": [
+    "Valley View Casino Center",
+    "San Diego Sports Arena",
+    "iPayOne Center"
+   ],
+   "city": "San Diego",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Toyota Arena",
+   "aliases": [
+    "Citizens Business Bank Arena"
+   ],
+   "city": "Ontario",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "The Warfield",
+   "aliases": [
+    "Warfield Theatre"
+   ],
+   "city": "San Francisco",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Theater"
+  },
+  {
+   "name": "The Regency Ballroom",
+   "aliases": [],
+   "city": "San Francisco",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Mountain Winery",
+   "aliases": [
+    "The Mountain Winery"
+   ],
+   "city": "Saratoga",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Santa Barbara Bowl",
+   "aliases": [],
+   "city": "Santa Barbara",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Frost Amphitheater",
+   "aliases": [],
+   "city": "Stanford",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Hollywood Palladium",
+   "aliases": [],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Theater"
+  },
+  {
+   "name": "The Showbox",
+   "aliases": [
+    "Showbox at the Market"
+   ],
+   "city": "Seattle",
+   "state": "WA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Red Rocks Amphitheatre",
+   "aliases": [
+    "Red Rocks Park and Amphitheatre"
+   ],
+   "city": "Morrison",
+   "state": "CO",
+   "ticketer": "AXS",
+   "confidence": "high",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Mission Ballroom",
+   "aliases": [],
+   "city": "Denver",
+   "state": "CO",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Bluebird Theater",
+   "aliases": [],
+   "city": "Denver",
+   "state": "CO",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Denver Coliseum",
+   "aliases": [],
+   "city": "Denver",
+   "state": "CO",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Arena"
+  },
+  {
+   "name": "Broadmoor World Arena",
+   "aliases": [
+    "Colorado Springs World Arena",
+    "World Arena"
+   ],
+   "city": "Colorado Springs",
+   "state": "CO",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Fiddler's Green Amphitheatre",
+   "aliases": [
+    "Coors Amphitheatre"
+   ],
+   "city": "Greenwood Village",
+   "state": "CO",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.axs.com/uk/venues/100869/fiddler-s-green-amphitheatre-greenwood-village-tickets"
+  },
+  {
+   "name": "Ball Arena",
+   "aliases": [
+    "Pepsi Center"
+   ],
+   "city": "Denver",
+   "state": "CO",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "history": [
+    {
+     "until": 2020,
+     "ticketer": "AXS"
+    }
+   ],
+   "source": "https://www.kroenkeentertainment.com/event-pages/journey-event-information/",
+   "note": "AXS until Kroenke's contract ended in Aug 2019; Ticketmaster after"
+  },
+  {
+   "name": "T-Mobile Center",
+   "aliases": [
+    "Sprint Center"
+   ],
+   "city": "Kansas City",
+   "state": "MO",
+   "ticketer": "AXS",
+   "confidence": "high",
+   "source": "https://www.axs.com/venues/101390/t-mobile-center-kansas-city-tickets",
+   "type": "Arena"
+  },
+  {
+   "name": "The Truman",
+   "aliases": [],
+   "city": "Kansas City",
+   "state": "MO",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Target Center",
+   "aliases": [],
+   "city": "Minneapolis",
+   "state": "MN",
+   "ticketer": "AXS",
+   "confidence": "high",
+   "history": [
+    {
+     "until": 2018,
+     "ticketer": "Ticketmaster"
+    }
+   ],
+   "source": "https://www.cbsnews.com/minnesota/news/target-center-ditches-ticketmaster-for-axs-ticketing/",
+   "note": "switch year approximate (2017-2018)",
+   "type": "Arena"
+  },
+  {
+   "name": "Minneapolis Armory",
+   "aliases": [
+    "The Armory"
+   ],
+   "city": "Minneapolis",
+   "state": "MN",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Toyota Center",
+   "aliases": [],
+   "city": "Houston",
+   "state": "TX",
+   "ticketer": "AXS",
+   "confidence": "high",
+   "source": "https://www.axs.com/venues/101329/toyota-center-houston-tickets",
+   "type": "Arena"
+  },
+  {
+   "name": "Toyota Stadium",
+   "aliases": [
+    "Pizza Hut Park",
+    "FC Dallas Stadium"
+   ],
+   "city": "Frisco",
+   "state": "TX",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "The Factory in Deep Ellum",
+   "aliases": [],
+   "city": "Dallas",
+   "state": "TX",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Billy Bob's Texas",
+   "aliases": [],
+   "city": "Fort Worth",
+   "state": "TX",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Mabee Center",
+   "aliases": [],
+   "city": "Tulsa",
+   "state": "OK",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Arena"
+  },
+  {
+   "name": "Terminal West",
+   "aliases": [],
+   "city": "Atlanta",
+   "state": "GA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Variety Playhouse",
+   "aliases": [],
+   "city": "Atlanta",
+   "state": "GA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Georgia Theatre",
+   "aliases": [],
+   "city": "Athens",
+   "state": "GA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Brooklyn Steel",
+   "aliases": [],
+   "city": "Brooklyn",
+   "state": "NY",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Webster Hall",
+   "aliases": [],
+   "city": "New York City",
+   "state": "NY",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Terminal 5",
+   "aliases": [],
+   "city": "New York City",
+   "state": "NY",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Forest Hills Stadium",
+   "aliases": [
+    "Forest Hills Tennis Stadium"
+   ],
+   "city": "Queens",
+   "state": "NY",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "The Vic Theatre",
+   "aliases": [
+    "The Vic"
+   ],
+   "city": "Chicago",
+   "state": "IL",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Radius",
+   "aliases": [
+    "Radius Chicago"
+   ],
+   "city": "Chicago",
+   "state": "IL",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Park West",
+   "aliases": [],
+   "city": "Chicago",
+   "state": "IL",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Royal Oak Music Theatre",
+   "aliases": [],
+   "city": "Royal Oak",
+   "state": "MI",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "The NorVa",
+   "aliases": [],
+   "city": "Norfolk",
+   "state": "VA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "Stage AE",
+   "aliases": [],
+   "city": "Pittsburgh",
+   "state": "PA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing",
+   "type": "Club"
+  },
+  {
+   "name": "JACK Cleveland Casino",
+   "aliases": [
+    "JACK Casino"
+   ],
+   "city": "Cleveland",
+   "state": "OH",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Key West Theater",
+   "aliases": [],
+   "city": "Key West",
+   "state": "FL",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.aeggp.com/axs-ticketing"
+  },
+  {
+   "name": "Grand Casino Arena",
+   "aliases": [
+    "Xcel Energy Center"
+   ],
+   "city": "Saint Paul",
+   "state": "MN",
+   "ticketer": "SeatGeek",
+   "confidence": "high",
+   "history": [
+    {
+     "until": 2026,
+     "ticketer": "Ticketmaster"
+    }
+   ],
+   "source": "https://www.fox9.com/sports/mn-wild-grand-casino-arena-drop-ticketmaster-switch-seatgeek"
+  },
+  {
+   "name": "Barclays Center",
+   "aliases": [],
+   "city": "Brooklyn",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "history": [
+    {
+     "until": 2021,
+     "ticketer": "Ticketmaster"
+    },
+    {
+     "until": 2023,
+     "ticketer": "SeatGeek"
+    }
+   ],
+   "source": "https://celebrityaccess.com/2023/01/16/report-barclays-center-switches-to-ticketmaster/",
+   "type": "Arena"
+  },
+  {
+   "name": "Climate Pledge Arena",
+   "aliases": [
+    "KeyArena",
+    "Seattle Center Coliseum"
+   ],
+   "city": "Seattle",
+   "state": "WA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://climatepledgearena.com/ticketmaster-box-office/"
+  },
+  {
+   "name": "Madison Square Garden",
+   "aliases": [],
+   "city": "New York City",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.msg.com/ticketmaster-help/",
+   "type": "Arena"
+  },
+  {
+   "name": "SoFi Stadium",
+   "aliases": [],
+   "city": "Inglewood",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "MetLife Stadium",
+   "aliases": [],
+   "city": "East Rutherford",
+   "state": "NJ",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Levi's Stadium",
+   "aliases": [],
+   "city": "Santa Clara",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "AT&T Stadium",
+   "aliases": [
+    "Cowboys Stadium"
+   ],
+   "city": "Arlington",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "NRG Stadium",
+   "aliases": [
+    "Reliant Stadium"
+   ],
+   "city": "Houston",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Mercedes-Benz Stadium",
+   "aliases": [],
+   "city": "Atlanta",
+   "state": "GA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Georgia Dome",
+   "aliases": [],
+   "city": "Atlanta",
+   "state": "GA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Stadium"
+  },
+  {
+   "name": "Hard Rock Stadium",
+   "aliases": [
+    "Sun Life Stadium",
+    "Dolphin Stadium"
+   ],
+   "city": "Miami Gardens",
+   "state": "FL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Raymond James Stadium",
+   "aliases": [],
+   "city": "Tampa",
+   "state": "FL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Soldier Field",
+   "aliases": [],
+   "city": "Chicago",
+   "state": "IL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Gillette Stadium",
+   "aliases": [],
+   "city": "Foxborough",
+   "state": "MA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lincoln Financial Field",
+   "aliases": [],
+   "city": "Philadelphia",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Ford Field",
+   "aliases": [],
+   "city": "Detroit",
+   "state": "MI",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lucas Oil Stadium",
+   "aliases": [],
+   "city": "Indianapolis",
+   "state": "IN",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Nissan Stadium",
+   "aliases": [
+    "LP Field"
+   ],
+   "city": "Nashville",
+   "state": "TN",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Acrisure Stadium",
+   "aliases": [
+    "Heinz Field"
+   ],
+   "city": "Pittsburgh",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lumen Field",
+   "aliases": [
+    "CenturyLink Field",
+    "Qwest Field"
+   ],
+   "city": "Seattle",
+   "state": "WA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Allegiant Stadium",
+   "aliases": [],
+   "city": "Paradise",
+   "state": "NV",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Empower Field at Mile High",
+   "aliases": [
+    "Sports Authority Field at Mile High",
+    "Broncos Stadium at Mile High",
+    "Invesco Field at Mile High"
+   ],
+   "city": "Denver",
+   "state": "CO",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "GEHA Field at Arrowhead Stadium",
+   "aliases": [
+    "Arrowhead Stadium"
+   ],
+   "city": "Kansas City",
+   "state": "MO",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "U.S. Bank Stadium",
+   "aliases": [],
+   "city": "Minneapolis",
+   "state": "MN",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "State Farm Stadium",
+   "aliases": [
+    "University of Phoenix Stadium"
+   ],
+   "city": "Glendale",
+   "state": "AZ",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lambeau Field",
+   "aliases": [],
+   "city": "Green Bay",
+   "state": "WI",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "M&T Bank Stadium",
+   "aliases": [],
+   "city": "Baltimore",
+   "state": "MD",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Northwest Stadium",
+   "aliases": [
+    "FedExField"
+   ],
+   "city": "Landover",
+   "state": "MD",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Bank of America Stadium",
+   "aliases": [],
+   "city": "Charlotte",
+   "state": "NC",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Paycor Stadium",
+   "aliases": [
+    "Paul Brown Stadium"
+   ],
+   "city": "Cincinnati",
+   "state": "OH",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Huntington Bank Field",
+   "aliases": [
+    "FirstEnergy Stadium",
+    "Cleveland Browns Stadium"
+   ],
+   "city": "Cleveland",
+   "state": "OH",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Prudential Center",
+   "aliases": [],
+   "city": "Newark",
+   "state": "NJ",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Chase Center",
+   "aliases": [],
+   "city": "San Francisco",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "United Center",
+   "aliases": [],
+   "city": "Chicago",
+   "state": "IL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "TD Garden",
+   "aliases": [
+    "TD Banknorth Garden"
+   ],
+   "city": "Boston",
+   "state": "MA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Xfinity Mobile Arena",
+   "aliases": [
+    "Wells Fargo Center",
+    "Wachovia Center"
+   ],
+   "city": "Philadelphia",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Capital One Arena",
+   "aliases": [
+    "Verizon Center",
+    "MCI Center"
+   ],
+   "city": "Washington",
+   "state": "DC",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "American Airlines Center",
+   "aliases": [],
+   "city": "Dallas",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "State Farm Arena",
+   "aliases": [
+    "Philips Arena"
+   ],
+   "city": "Atlanta",
+   "state": "GA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Kaseya Center",
+   "aliases": [
+    "FTX Arena",
+    "American Airlines Arena"
+   ],
+   "city": "Miami",
+   "state": "FL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Amalie Arena",
+   "aliases": [
+    "Tampa Bay Times Forum",
+    "St. Pete Times Forum"
+   ],
+   "city": "Tampa",
+   "state": "FL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Little Caesars Arena",
+   "aliases": [],
+   "city": "Detroit",
+   "state": "MI",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Bridgestone Arena",
+   "aliases": [
+    "Sommet Center"
+   ],
+   "city": "Nashville",
+   "state": "TN",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Golden 1 Center",
+   "aliases": [],
+   "city": "Sacramento",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "SAP Center",
+   "aliases": [
+    "HP Pavilion",
+    "San Jose Arena"
+   ],
+   "city": "San Jose",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Moody Center",
+   "aliases": [],
+   "city": "Austin",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Enterprise Center",
+   "aliases": [
+    "Scottrade Center"
+   ],
+   "city": "St. Louis",
+   "state": "MO",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "PPG Paints Arena",
+   "aliases": [
+    "Consol Energy Center"
+   ],
+   "city": "Pittsburgh",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Rocket Arena",
+   "aliases": [
+    "Rocket Mortgage FieldHouse",
+    "Quicken Loans Arena"
+   ],
+   "city": "Cleveland",
+   "state": "OH",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Spectrum Center",
+   "aliases": [
+    "Time Warner Cable Arena"
+   ],
+   "city": "Charlotte",
+   "state": "NC",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Smoothie King Center",
+   "aliases": [
+    "New Orleans Arena"
+   ],
+   "city": "New Orleans",
+   "state": "LA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "PHX Arena",
+   "aliases": [
+    "Footprint Center",
+    "Talking Stick Resort Arena",
+    "US Airways Center"
+   ],
+   "city": "Phoenix",
+   "state": "AZ",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Moda Center",
+   "aliases": [
+    "Rose Garden"
+   ],
+   "city": "Portland",
+   "state": "OR",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Gainbridge Fieldhouse",
+   "aliases": [
+    "Bankers Life Fieldhouse",
+    "Conseco Fieldhouse"
+   ],
+   "city": "Indianapolis",
+   "state": "IN",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Nationwide Arena",
+   "aliases": [],
+   "city": "Columbus",
+   "state": "OH",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Fiserv Forum",
+   "aliases": [],
+   "city": "Milwaukee",
+   "state": "WI",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Frost Bank Center",
+   "aliases": [
+    "AT&T Center"
+   ],
+   "city": "San Antonio",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "UBS Arena",
+   "aliases": [],
+   "city": "Elmont",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Nassau Coliseum",
+   "aliases": [
+    "Nassau Veterans Memorial Coliseum"
+   ],
+   "city": "Uniondale",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Kia Center",
+   "aliases": [
+    "Amway Center"
+   ],
+   "city": "Orlando",
+   "state": "FL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Delta Center",
+   "aliases": [
+    "Vivint Arena",
+    "Vivint Smart Home Arena",
+    "EnergySolutions Arena"
+   ],
+   "city": "Salt Lake City",
+   "state": "UT",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Honda Center",
+   "aliases": [
+    "Arrowhead Pond",
+    "Arrowhead Pond of Anaheim"
+   ],
+   "city": "Anaheim",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/honda+center-tickets-anaheim/venue/73797",
+   "type": "Arena"
+  },
+  {
+   "name": "Sacramento ARCO Arena",
+   "aliases": [
+    "Sleep Train Arena",
+    "Power Balance Pavilion",
+    "ARCO Arena"
+   ],
+   "city": "Sacramento",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Mellon Arena",
+   "aliases": [],
+   "city": "Pittsburgh",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lenovo Center",
+   "aliases": [
+    "PNC Arena",
+    "RBC Center"
+   ],
+   "city": "Raleigh",
+   "state": "NC",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Desert Diamond Arena",
+   "aliases": [
+    "Gila River Arena",
+    "Jobing.com Arena"
+   ],
+   "city": "Glendale",
+   "state": "AZ",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "FedExForum",
+   "aliases": [],
+   "city": "Memphis",
+   "state": "TN",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Allstate Arena",
+   "aliases": [
+    "Rosemont Horizon"
+   ],
+   "city": "Rosemont",
+   "state": "IL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Mohegan Sun Arena",
+   "aliases": [],
+   "city": "Uncasville",
+   "state": "CT",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "The Palace of Auburn Hills",
+   "aliases": [],
+   "city": "Auburn Hills",
+   "state": "MI",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "KFC Yum! Center",
+   "aliases": [],
+   "city": "Louisville",
+   "state": "KY",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "BOK Center",
+   "aliases": [],
+   "city": "Tulsa",
+   "state": "OK",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "Fargodome",
+   "aliases": [
+    "Fargo Dome"
+   ],
+   "city": "Fargo",
+   "state": "ND",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Stadium"
+  },
+  {
+   "name": "Caesars Superdome",
+   "aliases": [
+    "Mercedes-Benz Superdome",
+    "Louisiana Superdome",
+    "Superdome"
+   ],
+   "city": "New Orleans",
+   "state": "LA",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Stadium"
+  },
+  {
+   "name": "Colonial Life Arena",
+   "aliases": [
+    "Carolina Center"
+   ],
+   "city": "Columbia",
+   "state": "SC",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "Oakland Arena",
+   "aliases": [
+    "Oracle Arena",
+    "Oakland Coliseum Arena",
+    "The Arena in Oakland"
+   ],
+   "city": "Oakland",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "Save Mart Center",
+   "aliases": [],
+   "city": "Fresno",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "Frank Erwin Center",
+   "aliases": [],
+   "city": "Austin",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "Greensboro Coliseum",
+   "aliases": [
+    "Greensboro Coliseum Complex"
+   ],
+   "city": "Greensboro",
+   "state": "NC",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "Rupp Arena",
+   "aliases": [],
+   "city": "Lexington",
+   "state": "KY",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "Merriweather Post Pavilion",
+   "aliases": [],
+   "city": "Columbia",
+   "state": "MD",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Daikin Park",
+   "aliases": [
+    "Minute Maid Park",
+    "Enron Field"
+   ],
+   "city": "Houston",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Stadium"
+  },
+  {
+   "name": "Hersheypark Stadium",
+   "aliases": [],
+   "city": "Hershey",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "Meadowlands Arena",
+   "aliases": [
+    "Izod Center",
+    "Continental Airlines Arena",
+    "Brendan Byrne Arena"
+   ],
+   "city": "East Rutherford",
+   "state": "NJ",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "VyStar Veterans Memorial Arena",
+   "aliases": [
+    "Jacksonville Veterans Memorial Arena"
+   ],
+   "city": "Jacksonville",
+   "state": "FL",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "The Dome at America's Center",
+   "aliases": [
+    "Edward Jones Dome",
+    "Trans World Dome"
+   ],
+   "city": "St. Louis",
+   "state": "MO",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Stadium"
+  },
+  {
+   "name": "Van Andel Arena",
+   "aliases": [],
+   "city": "Grand Rapids",
+   "state": "MI",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "CHI Health Center Omaha",
+   "aliases": [
+    "CHI Health Center",
+    "CenturyLink Center Omaha",
+    "Qwest Center Omaha",
+    "CenturyLink Center",
+    "Qwest Center"
+   ],
+   "city": "Omaha",
+   "state": "NE",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "Paycom Center",
+   "aliases": [
+    "Chesapeake Energy Arena",
+    "Ford Center"
+   ],
+   "city": "Oklahoma City",
+   "state": "OK",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "Riverbend Music Center",
+   "aliases": [],
+   "city": "Cincinnati",
+   "state": "OH",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "note": "Live Nation-operated",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Radio City Music Hall",
+   "aliases": [],
+   "city": "New York City",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "Oak Mountain Amphitheatre",
+   "aliases": [
+    "Verizon Wireless Music Center"
+   ],
+   "city": "Pelham",
+   "state": "AL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "note": "Live Nation-operated"
+  },
+  {
+   "name": "Intuit Dome",
+   "aliases": [],
+   "city": "Inglewood",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "Schottenstein Center",
+   "aliases": [
+    "Value City Arena",
+    "Jerome Schottenstein Center"
+   ],
+   "city": "Columbus",
+   "state": "OH",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Arena"
+  },
+  {
+   "name": "Pinnacle Bank Arena",
+   "aliases": [],
+   "city": "Lincoln",
+   "state": "NE",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "Petco Park",
+   "aliases": [],
+   "city": "San Diego",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)",
+   "type": "Stadium"
+  },
+  {
+   "name": "Ohio Stadium",
+   "aliases": [],
+   "city": "Columbus",
+   "state": "OH",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "KeyBank Center",
+   "aliases": [
+    "First Niagara Center",
+    "HSBC Arena"
+   ],
+   "city": "Buffalo",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/keybank-center-tickets-buffalo/venue/153",
+   "type": "Arena"
+  },
+  {
+   "name": "John Paul Jones Arena",
+   "aliases": [],
+   "city": "Charlottesville",
+   "state": "VA",
+   "ticketer": "Ticketmaster / AXS",
+   "confidence": "high",
+   "source": "https://www.johnpauljonesarena.com/p/events-and-tickets/ticketing-information"
+  },
+  {
+   "name": "Intrust Bank Arena",
+   "aliases": [],
+   "city": "Wichita",
+   "state": "KS",
+   "ticketer": "Select-A-Seat",
+   "confidence": "high",
+   "source": "https://www.intrustbankarena.com/events-tickets/ticket-information",
+   "note": "venue box office; some concerts also on Ticketmaster"
+  },
+  {
+   "name": "Legacy Arena",
+   "aliases": [
+    "BJCC Arena",
+    "Legacy Arena at the BJCC"
+   ],
+   "city": "Birmingham",
+   "state": "AL",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/262203"
+  },
+  {
+   "name": "Oracle Park",
+   "aliases": [
+    "AT&T Park",
+    "SBC Park",
+    "Pacific Bell Park"
+   ],
+   "city": "San Francisco",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/",
+   "type": "Stadium"
+  },
+  {
+   "name": "Ryman Auditorium",
+   "aliases": [],
+   "city": "Nashville",
+   "state": "TN",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/ryman-auditorium-tickets-nashville-tn/venue/221356"
+  },
+  {
+   "name": "Hollywood Bowl",
+   "aliases": [],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "Hollywood Bowl box office",
+   "confidence": "high",
+   "source": "https://www.hollywoodbowl.com/concerts-and-events/packages-and-ticket-info/tickets-faq",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "The Met Philadelphia",
+   "aliases": [
+    "The Met"
+   ],
+   "city": "Philadelphia",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "note": "Live Nation venue",
+   "type": "Theater"
+  },
+  {
+   "name": "Paramount Theatre",
+   "aliases": [],
+   "city": "Seattle",
+   "state": "WA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "source": "https://www.axs.com/venues/101582/paramount-theatre-seattle-seattle-tickets",
+   "note": "Ticketmaster in earlier years; switch year unknown"
+  },
+  {
+   "name": "Busch Stadium",
+   "aliases": [],
+   "city": "St. Louis",
+   "state": "MO",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "Blossom Music Center",
+   "aliases": [],
+   "city": "Cuyahoga Falls",
+   "state": "OH",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "note": "Live Nation-operated",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Chicago Theatre",
+   "aliases": [],
+   "city": "Chicago",
+   "state": "IL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "note": "MSG-owned"
+  },
+  {
+   "name": "American Family Field",
+   "aliases": [
+    "Miller Park"
+   ],
+   "city": "Milwaukee",
+   "state": "WI",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "American Family Insurance Amphitheater",
+   "aliases": [
+    "Marcus Amphitheater"
+   ],
+   "city": "Milwaukee",
+   "state": "WI",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/57479"
+  },
+  {
+   "name": "MVP Arena",
+   "aliases": [
+    "Times Union Center",
+    "Pepsi Arena",
+    "Knickerbocker Arena"
+   ],
+   "city": "Albany",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "low",
+   "note": "not source-verified (background knowledge)"
+  },
+  {
+   "name": "Maine Savings Amphitheater",
+   "aliases": [
+    "Darling's Waterfront Pavilion",
+    "Cross Insurance Center Waterfront"
+   ],
+   "city": "Bangor",
+   "state": "ME",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/9107"
+  },
+  {
+   "name": "Truliant Amphitheater",
+   "aliases": [
+    "PNC Music Pavilion",
+    "Verizon Wireless Amphitheatre"
+   ],
+   "city": "Charlotte",
+   "state": "NC",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "note": "Live Nation-operated"
+  },
+  {
+   "name": "Cynthia Woods Mitchell Pavilion",
+   "aliases": [],
+   "city": "The Woodlands",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/475245",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Aragon Ballroom",
+   "aliases": [
+    "Byline Bank Aragon Ballroom"
+   ],
+   "city": "Chicago",
+   "state": "IL",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "source": "https://www.aragonballroomchicago.com/"
+  },
+  {
+   "name": "Veterans United Home Loans Amphitheater",
+   "aliases": [
+    "Verizon Wireless Amphitheater",
+    "Farm Bureau Live"
+   ],
+   "city": "Virginia Beach",
+   "state": "VA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "note": "Live Nation-operated"
+  },
+  {
+   "name": "Bill Graham Civic Auditorium",
+   "aliases": [],
+   "city": "San Francisco",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/230157",
+   "type": "Unknown"
+  },
+  {
+   "name": "Jiffy Lube Live",
+   "aliases": [
+    "Nissan Pavilion"
+   ],
+   "city": "Bristow",
+   "state": "VA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "note": "Live Nation-operated",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Harveys Outdoor Arena",
+   "aliases": [
+    "Lake Tahoe Outdoor Arena at Harveys",
+    "Lake Tahoe Amphitheatre"
+   ],
+   "city": "Stateline",
+   "state": "NV",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/189219",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "CMAC",
+   "aliases": [
+    "Constellation Brands–Marvin Sands Performing Arts Center"
+   ],
+   "city": "Canandaigua",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/38",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Walmart AMP",
+   "aliases": [
+    "Walmart Arkansas Music Pavilion"
+   ],
+   "city": "Rogers",
+   "state": "AR",
+   "ticketer": "Walton Arts Center box office",
+   "confidence": "high",
+   "source": "https://waltonartscenter.org/AMP/"
+  },
+  {
+   "name": "Wachovia Spectrum",
+   "aliases": [
+    "The Spectrum",
+    "CoreStates Spectrum"
+   ],
+   "city": "Philadelphia",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "type": "Arena"
+  },
+  {
+   "name": "Bryce Jordan Center",
+   "aliases": [],
+   "city": "State College",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://bjc.psu.edu/events/ticket-information",
+   "type": "Arena"
+  },
+  {
+   "name": "Vibrant Arena at The MARK",
+   "aliases": [
+    "iWireless Center",
+    "TaxSlayer Center",
+    "The MARK of the Quad Cities"
+   ],
+   "city": "Moline",
+   "state": "IL",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/49264"
+  },
+  {
+   "name": "Gas South Arena",
+   "aliases": [
+    "Arena at Gwinnett Center",
+    "The Arena at Gwinnett Center",
+    "Infinite Energy Arena"
+   ],
+   "city": "Duluth",
+   "state": "GA",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "history": [
+    {
+     "until": 2026,
+     "ticketer": "Ticketmaster"
+    }
+   ],
+   "source": "https://www.axs.com/venues/101263/gas-south-arena-duluth-tickets",
+   "note": "switched to AXS in 2026 (approximate)"
+  },
+  {
+   "name": "Brookshire Grocery Arena",
+   "aliases": [
+    "CenturyTel Center",
+    "CenturyLink Center Bossier City"
+   ],
+   "city": "Bossier City",
+   "state": "LA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/221945"
+  },
+  {
+   "name": "Nationals Park",
+   "aliases": [],
+   "city": "Washington",
+   "state": "DC",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/172526",
+   "type": "Stadium"
+  },
+  {
+   "name": "Freedom Hall",
+   "aliases": [],
+   "city": "Louisville",
+   "state": "KY",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/180357",
+   "type": "Arena"
+  },
+  {
+   "name": "North Charleston Coliseum",
+   "aliases": [],
+   "city": "North Charleston",
+   "state": "SC",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/369072",
+   "type": "Arena"
+  },
+  {
+   "name": "Bon Secours Wellness Arena",
+   "aliases": [
+    "Bi-Lo Center",
+    "BI-LO Center"
+   ],
+   "city": "Greenville",
+   "state": "SC",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://travel.ticketmaster.com/en-US/venue/1821"
+  },
+  {
+   "name": "XL Center",
+   "aliases": [
+    "Hartford Civic Center"
+   ],
+   "city": "Hartford",
+   "state": "CT",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venueinfo/237575/",
+   "type": "Arena"
+  },
+  {
+   "name": "Mississippi Coast Coliseum",
+   "aliases": [],
+   "city": "Biloxi",
+   "state": "MS",
+   "ticketer": "AXS",
+   "confidence": "high",
+   "source": "https://www.axs.com/venues/101101/mississippi-coast-coliseum-biloxi-tickets",
+   "type": "Arena"
+  },
+  {
+   "name": "Cheyenne Frontier Days Arena",
+   "aliases": [],
+   "city": "Cheyenne",
+   "state": "WY",
+   "ticketer": "Cheyenne Frontier Days box office",
+   "confidence": "medium",
+   "source": "https://cfdrodeo.com/2025/12/cheyenne-frontier-days-announces-2026-concerts/",
+   "type": "Outdoor arena"
+  },
+  {
+   "name": "The Wiltern",
+   "aliases": [
+    "Wiltern Theatre"
+   ],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/",
+   "type": "Theater"
+  },
+  {
+   "name": "Beacon Theatre",
+   "aliases": [],
+   "city": "New York City",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/483425"
+  },
+  {
+   "name": "Citizens Bank Park",
+   "aliases": [],
+   "city": "Philadelphia",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/",
+   "type": "Stadium"
+  },
+  {
+   "name": "Dodger Stadium",
+   "aliases": [],
+   "city": "Los Angeles",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/"
+  },
+  {
+   "name": "SDCCU Stadium",
+   "aliases": [
+    "Qualcomm Stadium",
+    "Jack Murphy Stadium"
+   ],
+   "city": "San Diego",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium"
+  },
+  {
+   "name": "Citi Field",
+   "aliases": [],
+   "city": "New York City",
+   "state": "NY",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/237674"
+  },
+  {
+   "name": "Camping World Stadium",
+   "aliases": [
+    "Florida Citrus Bowl",
+    "Citrus Bowl"
+   ],
+   "city": "Orlando",
+   "state": "FL",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/278605"
+  },
+  {
+   "name": "Great American Ball Park",
+   "aliases": [],
+   "city": "Cincinnati",
+   "state": "OH",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/"
+  },
+  {
+   "name": "PNC Park",
+   "aliases": [],
+   "city": "Pittsburgh",
+   "state": "PA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/180453",
+   "type": "Stadium"
+  },
+  {
+   "name": "WaMu Theater",
+   "aliases": [
+    "WAMU Theater"
+   ],
+   "city": "Seattle",
+   "state": "WA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/123666",
+   "type": "Unknown"
+  },
+  {
+   "name": "Fox Theatre",
+   "aliases": [],
+   "city": "Detroit",
+   "state": "MI",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/65547"
+  },
+  {
+   "name": "The Fillmore Detroit",
+   "aliases": [
+    "State Theatre"
+   ],
+   "city": "Detroit",
+   "state": "MI",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/65587",
+   "type": "Theater"
+  },
+  {
+   "name": "Wang Theatre",
+   "aliases": [
+    "Boch Center Wang Theatre"
+   ],
+   "city": "Boston",
+   "state": "MA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/8248"
+  },
+  {
+   "name": "Shell Energy Stadium",
+   "aliases": [
+    "BBVA Compass Stadium",
+    "BBVA Stadium"
+   ],
+   "city": "Houston",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "medium",
+   "source": "https://www.ticketmaster.com/venue/476082"
+  },
+  {
+   "name": "Hollywood Casino Amphitheatre",
+   "aliases": [
+    "Verizon Wireless Amphitheater St. Louis",
+    "Riverport Amphitheatre"
+   ],
+   "city": "Maryland Heights",
+   "state": "MO",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/49672"
+  },
+  {
+   "name": "Denny Sanford Premier Center",
+   "aliases": [],
+   "city": "Sioux Falls",
+   "state": "SD",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/50561",
+   "type": "Arena"
+  },
+  {
+   "name": "Ruoff Music Center",
+   "aliases": [
+    "Klipsch Music Center",
+    "Verizon Wireless Music Center Noblesville",
+    "Deer Creek Music Center"
+   ],
+   "city": "Noblesville",
+   "state": "IN",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/41099",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Snapdragon Stadium",
+   "aliases": [],
+   "city": "San Diego",
+   "state": "CA",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/82847"
+  },
+  {
+   "name": "Freedom Mortgage Pavilion",
+   "aliases": [
+    "Susquehanna Bank Center",
+    "BB&T Pavilion",
+    "Tweeter Center"
+   ],
+   "city": "Camden",
+   "state": "NJ",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/16465",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "Credit Union 1 Arena",
+   "aliases": [
+    "UIC Pavilion"
+   ],
+   "city": "Chicago",
+   "state": "IL",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/32831"
+  },
+  {
+   "name": "Xfinity Theatre",
+   "aliases": [
+    "Comcast Theatre",
+    "Hartford HealthCare Amphitheater",
+    "Meadows Music Theatre"
+   ],
+   "city": "Hartford",
+   "state": "CT",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "note": "Live Nation-operated",
+   "type": "Amphitheater"
+  },
+  {
+   "name": "BMO Harris Bradley Center",
+   "aliases": [
+    "Bradley Center"
+   ],
+   "city": "Milwaukee",
+   "state": "WI",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/57468",
+   "type": "Arena"
+  },
+  {
+   "name": "Isleta Amphitheater",
+   "aliases": [
+    "Journal Pavilion"
+   ],
+   "city": "Albuquerque",
+   "state": "NM",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/246150"
+  },
+  {
+   "name": "The Anthem",
+   "aliases": [],
+   "city": "Washington",
+   "state": "DC",
+   "ticketer": "AXS",
+   "confidence": "medium",
+   "history": [
+    {
+     "until": 2024,
+     "ticketer": "Ticketmaster"
+    }
+   ],
+   "source": "https://www.axs.com/venues/126387/the-anthem-washington-tickets",
+   "note": "Ticketmaster in early years; switch year approximate",
+   "type": "Club"
+  },
+  {
+   "name": "Germania Insurance Amphitheater",
+   "aliases": [
+    "Austin360 Amphitheater",
+    "Austin 360 Amphitheater"
+   ],
+   "city": "Austin",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "http://germaniaamp.com/venue-rules-regulations/ticket-purchasing-info"
+  },
+  {
+   "name": "Globe Life Field",
+   "aliases": [],
+   "city": "Arlington",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/"
+  },
+  {
+   "name": "Alamodome",
+   "aliases": [],
+   "city": "San Antonio",
+   "state": "TX",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/475247",
+   "type": "Stadium"
+  },
+  {
+   "name": "L&N Federal Credit Union Stadium",
+   "aliases": [
+    "Papa John's Cardinal Stadium",
+    "Cardinal Stadium"
+   ],
+   "city": "Louisville",
+   "state": "KY",
+   "ticketer": "Ticketmaster",
+   "confidence": "high",
+   "source": "https://www.ticketmaster.com/venue/180723"
+  },
+  {
+   "name": "Central Park",
+   "aliases": [],
+   "city": "New York City",
+   "state": "NY",
+   "ticketer": "Varies by event",
+   "confidence": "high",
+   "note": "festival/outdoor site; ticketer depends on the event",
+   "type": "Festival site"
+  },
+  {
+   "name": "Zilker Park",
+   "aliases": [],
+   "city": "Austin",
+   "state": "TX",
+   "ticketer": "Varies by event",
+   "confidence": "high",
+   "note": "festival/outdoor site; ticketer depends on the event",
+   "type": "Festival site"
+  },
+  {
+   "name": "Empire Polo Club",
+   "aliases": [],
+   "city": "Indio",
+   "state": "CA",
+   "ticketer": "Varies by event",
+   "confidence": "high",
+   "note": "festival/outdoor site; ticketer depends on the event",
+   "type": "Festival site"
+  },
+  {
+   "name": "Piedmont Park",
+   "aliases": [],
+   "city": "Atlanta",
+   "state": "GA",
+   "ticketer": "Varies by event",
+   "confidence": "high",
+   "note": "festival/outdoor site; ticketer depends on the event",
+   "type": "Festival site"
+  },
+  {
+   "name": "Benjamin Franklin Parkway",
+   "aliases": [],
+   "city": "Philadelphia",
+   "state": "PA",
+   "ticketer": "Varies by event",
+   "confidence": "high",
+   "note": "festival/outdoor site; ticketer depends on the event",
+   "type": "Festival site"
+  },
+  {
+   "name": "Fair Grounds Race Course",
+   "aliases": [],
+   "city": "New Orleans",
+   "state": "LA",
+   "ticketer": "Varies by event",
+   "confidence": "high",
+   "note": "festival/outdoor site; ticketer depends on the event",
+   "type": "Festival site"
+  }
+ ]
+}

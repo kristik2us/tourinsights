@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>showstats · Artist demand & on-sale estimator</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --line:#2a2f3a; --text:#e8eaf0; --muted:#9aa3b2; --accent:#7c5cff; --good:#2fbf71; --warn:#f5a524; --bad:#ef4444; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:20px 28px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+  h1 { font-size:20px; margin:0; } h1 span { color:var(--accent); }
+  .pill { font-size:12px; padding:3px 10px; border-radius:99px; border:1px solid var(--line); color:var(--muted); }
+  main { max-width:1100px; margin:0 auto; padding:24px; display:grid; gap:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .card h2 { font-size:15px; margin:0 0 14px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+  form .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; }
+  label { display:flex; flex-direction:column; gap:5px; font-size:13px; color:var(--muted); }
+  input { background:#0c0e12; border:1px solid var(--line); color:var(--text); border-radius:8px; padding:9px 11px; font-size:14px; }
+  input:focus { outline:2px solid var(--accent); border-color:transparent; }
+  .check { flex-direction:row; align-items:center; gap:8px; margin-top:22px; }
+  details { margin-top:14px; } summary { cursor:pointer; color:var(--muted); font-size:13px; }
+  details .grid { margin-top:12px; }
+  .actions { display:flex; gap:10px; margin-top:18px; flex-wrap:wrap; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:10px 18px; font-size:14px; font-weight:600; cursor:pointer; }
+  button.secondary { background:transparent; border:1px solid var(--line); color:var(--text); }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  button.small { padding:6px 12px; font-size:13px; font-weight:500; }
+  .pager { display:flex; align-items:center; gap:10px; margin-top:10px; flex-wrap:wrap; }
+  .pager:empty { display:none; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; }
+  .kpi { background:#0c0e12; border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .kpi .v { font-size:26px; font-weight:700; } .kpi .l { font-size:12px; color:var(--muted); } .kpi .s { font-size:12px; color:var(--muted); margin-top:2px; }
+  .bar { height:12px; border-radius:6px; overflow:hidden; display:flex; background:#0c0e12; border:1px solid var(--line); margin:8px 0 4px; }
+  .bar .h { background:var(--good); } .bar .b { background:var(--bad); }
+  .legend { display:flex; gap:16px; font-size:12px; color:var(--muted); }
+  .dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px; vertical-align:middle; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:500; }
+  td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+  .warn { background:rgba(245,165,36,.1); border:1px solid rgba(245,165,36,.35); color:#f8c56a; border-radius:8px; padding:9px 12px; font-size:13px; margin-bottom:8px; }
+  .err { background:rgba(239,68,68,.1); border:1px solid rgba(239,68,68,.35); color:#fca5a5; border-radius:8px; padding:9px 12px; font-size:13px; }
+  .muted { color:var(--muted); font-size:12px; }
+  .hidden { display:none; }
+  select { background:#0c0e12; border:1px solid var(--line); color:var(--text); border-radius:8px; padding:9px 11px; font-size:14px; }
+  .cats { display:grid; gap:8px; }
+  .cat { display:grid; grid-template-columns:170px 1fr 70px; gap:10px; align-items:center; font-size:13px; }
+  .cat .track { height:10px; background:#0c0e12; border:1px solid var(--line); border-radius:5px; overflow:hidden; }
+  .cat .fill { height:100%; background:var(--accent); }
+  .tag { display:inline-block; font-size:11px; padding:1px 7px; border-radius:99px; border:1px solid var(--line); color:var(--muted); margin:1px 3px 1px 0; }
+  a { color:#a99bff; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:20px; } @media (max-width:800px){ .two{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1><span>show</span>stats</h1>
+  <span class="pill" id="sources">checking data sources…</span>
+</header>
+<main>
+  <section class="card">
+    <h2>Show details</h2>
+    <form id="form" autocomplete="off">
+      <div class="grid">
+        <label>Artist *<input name="artist" required maxlength="200" placeholder="e.g. Phoebe Bridgers"></label>
+        <label>Venue<input name="venue" maxlength="200" placeholder="e.g. Hollywood Bowl"></label>
+        <label>Venue capacity<input name="capacity" inputmode="numeric" placeholder="e.g. 17500"></label>
+        <label>City<input name="city" maxlength="100" placeholder="e.g. Los Angeles"></label>
+        <label>State<input name="state" maxlength="40" placeholder="e.g. CA"></label>
+        <label>Shows on tour<input name="shows" inputmode="numeric" placeholder="auto"></label>
+        <label class="check"><input type="checkbox" name="verified_fan"> Verified-fan / registration sale</label>
+        <label class="check" id="news-opt"><input type="checkbox" name="include_news" checked> Sale complaints in the news (Google News)</label>
+        <label class="check" id="tours-opt"><input type="checkbox" name="include_tours" checked> Popularity by state (past sell-outs, Wikipedia)</label>
+        <label>News window<select name="news_window"><option value="week">Past week</option><option value="month" selected>Past month</option><option value="year">Past year</option><option value="2years">Past 2 years</option><option value="3years">Past 3 years</option></select></label>
+      </div>
+      <details>
+        <summary>Manual metrics (optional; overrides or fills in API data)</summary>
+        <div class="grid">
+          <label>Spotify monthly listeners<input name="spotify_monthly_listeners" inputmode="numeric" placeholder="from the artist's Spotify page"></label>
+          <label>Spotify popularity (0–100)<input name="spotify_popularity" inputmode="numeric"></label>
+          <label>Spotify followers<input name="spotify_followers" inputmode="numeric"></label>
+          <label>Last.fm listeners<input name="lastfm_listeners" inputmode="numeric"></label>
+          <label>Last.fm playcount<input name="lastfm_playcount" inputmode="numeric"></label>
+          <label>Wikipedia median daily views (1 yr)<input name="wiki_daily_views" inputmode="decimal"></label>
+          <label>Wikipedia momentum (30d ÷ 1-yr median)<input name="wiki_momentum" inputmode="decimal" placeholder="e.g. 1.4"></label>
+        </div>
+      </details>
+      <div class="actions">
+        <button type="submit" id="go">Get stats</button>
+        <button type="button" class="secondary" id="clear">Clear</button>
+      </div>
+    </form>
+  </section>
+
+  <section id="out" class="hidden">
+    <div id="msgs"></div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px">
+        <div><div style="font-size:22px;font-weight:700" id="r-artist"></div><div class="muted" id="r-where"></div></div>
+        <div class="actions" style="margin:0">
+          <button type="button" class="secondary" id="dl-csv">Download CSV</button>
+          <button type="button" class="secondary" id="dl-json">Download JSON</button>
+        </div>
+      </div>
+      <div class="kpis" id="kpis"></div>
+      <div id="split" style="margin-top:18px"></div>
+    </div>
+    <div class="two" style="margin-top:20px">
+      <div class="card"><h2>Artist metrics</h2><table id="metrics"></table></div>
+      <div class="card"><h2>Popularity breakdown</h2><table id="components"></table></div>
+    </div>
+  </section>
+
+  <section class="card hidden" id="news-card">
+    <h2>In the news <span class="muted" id="news-window" style="text-transform:none;letter-spacing:0"></span></h2>
+    <div class="muted hidden" id="news-empty">News search was turned off for this lookup (or <code>MUSICSTATS_DISABLE_GOOGLE_NEWS</code> is set).</div>
+    <div id="news-body">
+    <div class="kpis" id="news-kpis"></div>
+    <div class="two" style="margin-top:18px">
+      <div><div class="muted" style="margin-bottom:8px">Complaint categories</div><div class="cats" id="news-cats"></div></div>
+      <div><div class="muted" style="margin-bottom:8px">Most-mentioned phrases</div><div id="news-phrases"></div></div>
+    </div>
+    <div class="muted" style="margin:18px 0 8px">Complaint headlines (newest first)</div>
+    <div style="overflow-x:auto"><table id="news-top"></table></div>
+    <p class="muted" style="margin-bottom:0">Headlines from Google News, keyword-classified. Bot mentions reflect press coverage, not a measured bot count.</p>
+    </div>
+  </section>
+
+  <section class="card hidden" id="states-card">
+    <h2>Popularity by state <span class="muted" style="text-transform:none;letter-spacing:0">· estimated from past sell-outs</span></h2>
+    <div class="muted hidden" id="states-empty"></div>
+    <div id="states-body">
+      <div class="kpis" id="states-kpis"></div>
+      <div class="muted" style="margin:18px 0 8px">States ranked by popularity index</div>
+      <div style="overflow-x:auto"><table id="states-table"></table></div>
+      <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:10px;margin:18px 0 8px">
+        <div class="muted">Popular shows by state (best-selling first)</div>
+        <label style="flex-direction:row;align-items:center;gap:8px">State <select id="states-filter"></select></label>
+      </div>
+      <div style="overflow-x:auto"><table id="shows-table"></table></div>
+      <p class="muted" style="margin-bottom:0" id="states-note"></p>
+    </div>
+  </section>
+
+  <section class="card hidden" id="history-card">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+      <h2 style="margin:0">This session's lookups</h2>
+      <div class="actions" style="margin:0">
+        <button type="button" class="secondary" id="dl-all-csv">Download all (CSV)</button>
+        <button type="button" class="secondary" id="dl-all-json">Download all (JSON)</button>
+      </div>
+    </div>
+    <div style="overflow-x:auto;margin-top:12px"><table id="history"></table></div>
+    <div class="actions" style="margin-top:12px">
+      <button type="button" class="secondary" id="clear-history">Clear results</button>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const lookups = [];
+let current = null;
+
+const fmt = (n) => n == null ? "—" : typeof n === "string" ? n : Number(n).toLocaleString();
+const pct = (p) => p == null ? "—" : Math.round(p * 100) + "%";
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const label = (k) => k.replace(/_/g, " ").replace(/^\w/, c => c.toUpperCase());
+
+const PAGE = 10;
+
+function rows(table, header, data, numCols = [], paged = false) {
+  table.replaceChildren();
+  const tr = el("tr"); header.forEach((h, i) => tr.append(el("th", h, numCols.includes(i) ? "num" : ""))); table.append(tr);
+  const make = (r) => { const t = el("tr"); r.forEach((c, i) => { const td = el("td", c instanceof Node ? null : c, numCols.includes(i) ? "num" : ""); if (c instanceof Node) td.append(c); t.append(td); }); return t; };
+  if (paged) pager(table, data, make); else data.forEach(r => table.append(make(r)));
+}
+
+// Rows are built only when revealed, so long tables stay cheap to render.
+function pager(table, data, make) {
+  let bar = table.parentElement.nextElementSibling;
+  if (!bar?.classList.contains("pager")) { bar = el("div", null, "pager"); table.parentElement.after(bar); }
+  let shown = 0;
+  const btn = (text, fn) => { const b = el("button", text, "secondary small"); b.type = "button"; b.onclick = fn; return b; };
+  const showTo = (n) => {
+    n = Math.min(n, data.length);
+    if (n > shown) table.append(...data.slice(shown, n).map(make));
+    else while (table.rows.length > n + 1) table.lastElementChild.remove();
+    shown = n;
+    bar.replaceChildren();
+    if (data.length <= PAGE) return;
+    bar.append(el("span", `Showing ${shown} of ${data.length}`, "muted"));
+    if (shown < data.length) bar.append(btn(`View ${Math.min(PAGE, data.length - shown)} more`, () => showTo(shown + PAGE)), btn("Show all", () => showTo(data.length)));
+    if (shown > PAGE) bar.append(btn("Show less", () => showTo(PAGE)));
+  };
+  showTo(PAGE);
+}
+
+function kpi(v, l, s) { const d = el("div", null, "kpi"); d.append(el("div", v, "v"), el("div", l, "l")); if (s) d.append(el("div", s, "s")); return d; }
+
+function oddsColor(p) { return p >= .7 ? "var(--bad)" : p >= .35 ? "var(--warn)" : "var(--good)"; }
+
+function render(r) {
+  current = r;
+  $("#out").classList.remove("hidden");
+  const msgs = $("#msgs"); msgs.replaceChildren();
+  r.warnings.forEach(w => msgs.append(el("div", w, "warn")));
+  Object.entries(r.errors || {}).forEach(([s, e]) => msgs.append(el("div", `${s}: ${e}`, "warn")));
+
+  $("#r-artist").textContent = r.artist;
+  const where = [r.input.venue, [r.input.city, r.input.state].filter(Boolean).join(", ")].filter(Boolean).join(" · ");
+  $("#r-where").textContent = where || "No venue specified";
+
+  const e = r.estimate, k = $("#kpis"); k.replaceChildren();
+  k.append(kpi(r.popularity_score == null ? "—" : Math.round(r.popularity_score), "Popularity score (0–100)"));
+  const vc = r.venue_capacity;
+  if (vc) k.append(kpi(fmt(vc.capacity), "Venue capacity", vc.source === "entered" ? "entered" : `Wikipedia · ${vc.title}`));
+  if (e) {
+    const a = kpi(pct(e.presale_sellout_probability), "Presale sell-out odds"); a.querySelector(".v").style.color = oddsColor(e.presale_sellout_probability);
+    const b = kpi(pct(e.onsale_sellout_probability), "General onsale sell-out odds"); b.querySelector(".v").style.color = oddsColor(e.onsale_sellout_probability);
+    k.append(a, b,
+      kpi(fmt(e.total_sessions), "Waiting-room sessions", `range ${fmt(e.sessions_low)} – ${fmt(e.sessions_high)}`),
+      kpi(fmt(e.active_buyers), "Active buyers / show", `demand ÷ capacity ${e.demand_ratio}×`));
+    const s = $("#split"); s.replaceChildren();
+    s.append(el("div", "Waiting-room traffic: humans vs bots", "muted"));
+    const bar = el("div", null, "bar"); const h = el("div", null, "h"); h.style.width = e.human_percent + "%"; const bb = el("div", null, "b"); bb.style.width = e.bot_percent + "%"; bar.append(h, bb); s.append(bar);
+    const lg = el("div", null, "legend");
+    const l1 = el("span"); l1.append(el("span", null, "dot")); l1.firstChild.style.background = "var(--good)"; l1.append(`Humans ${e.human_percent}% (${fmt(e.human_sessions)} sessions)`);
+    const l2 = el("span"); l2.append(el("span", null, "dot")); l2.firstChild.style.background = "var(--bad)"; l2.append(`Bots ${e.bot_percent}% (${fmt(e.bot_sessions)} sessions)`);
+    lg.append(l1, l2); s.append(lg);
+  } else { $("#split").replaceChildren(); }
+
+  const extLink = (href, text) => { const a = el("a", text); a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer"; return a; };
+  rows($("#metrics"), ["Metric", "Value"], Object.entries(r.metrics).map(([k2, v]) => [label(k2),
+    k2.endsWith("_url") && typeof v === "string" && v.startsWith("https://") ? extLink(v, k2 === "spotify_url" ? "Open on Spotify ↗" : v)
+      : Array.isArray(v) ? (v.join(", ") || "—") : fmt(v)]), [1]);
+  const comps = Object.entries(r.popularity_components || {});
+  rows($("#components"), ["Component", "Score"], comps.length ? comps.map(([k2, v]) => [label(k2), v]) : [["No data", "—"]], [1]);
+
+  renderNews(r.news);
+  renderStates(r);
+}
+
+function renderStates(r) {
+  const card = $("#states-card"), th = r.tour_history;
+  card.classList.remove("hidden");
+  const empty = !th || !th.by_state.length;
+  $("#states-empty").classList.toggle("hidden", !empty);
+  $("#states-body").classList.toggle("hidden", empty);
+  if (!th) { $("#states-empty").textContent = "State popularity was turned off for this lookup (or Wikipedia is disabled/no article was found)."; return; }
+  if (empty) { $("#states-empty").textContent = `No US shows with box-score tables were found in ${th.tours_checked} Wikipedia tour article(s) for this artist.`; return; }
+  const loc = th.location, top = th.by_state[0];
+  const kp = [
+    kpi(fmt(th.us_show_dates), "US show dates found", `${fmt(th.us_engagements)} engagements · ${th.by_state.length} states`),
+    kpi(pct(th.us_sellout_rate), "US sell-out rate", `${fmt(th.sold_out)} of ${fmt(th.with_capacity)} with box scores`),
+    kpi(top.state, "Most popular state", `index ${top.popularity_index ?? "—"}`),
+  ];
+  if (loc) {
+    const s = loc.summary;
+    kp.push(kpi(s ? `#${s.rank}` : "—", `${loc.state} rank`, s ? `of ${loc.states_ranked} · index ${s.popularity_index ?? "—"} · ${s.vs_us ?? "—"}× US rate` : "no past shows found here"));
+    if (loc.city) kp.push(kpi(`${loc.city_sold_out} / ${loc.city_shows}`, `${loc.city} sold-out engagements`));
+  }
+  $("#states-kpis").replaceChildren(...kp);
+  const tixText = (t) => Object.entries(t || {}).map(([c, n]) => `${c} (${n})`).join(", ") || "Unknown";
+  rows($("#states-table"), ["#", "State", "Index", "Engagements", "Dates", "Sold out", "Sell-out rate", "Avg fill", "Attendance", "vs US", "Usual ticketers", "Cities"],
+    th.by_state.map(s => [s.rank, s.state, s.popularity_index ?? "—", s.engagements, s.show_dates, `${s.sold_out} / ${s.with_capacity}`,
+      pct(s.sellout_rate), pct(s.avg_fill), fmt(s.attendance), s.vs_us == null ? "—" : s.vs_us + "×", tixText(s.ticketers), s.cities.join(", ")]), [0, 2, 3, 4, 6, 7, 8, 9], true);
+  const sel = $("#states-filter");
+  sel.replaceChildren(el("option", "All states"), ...th.by_state.map(s => el("option", s.state)));
+  sel.firstChild.value = "";
+  sel.value = loc && th.by_state.some(s => s.state === loc.state) ? loc.state : "";
+  const drawShows = () => rows($("#shows-table"), ["State", "City", "Venue", "Venue type", "Venue capacity", "Usual ticketer", "Tour", "Dates", "Attendance", "Fill", "Sold out"],
+    th.shows.filter(s => !sel.value || s.state === sel.value).map(s => [s.state, s.city, s.venue || "—", s.venue_type || "Unknown", fmt(s.venue_capacity), s.ticketer || "Unknown", s.year ? `${s.tour} (${s.year})` : s.tour,
+      s.dates.join(", "), fmt(s.attendance), pct(s.fill), s.sold_out == null ? "—" : s.sold_out ? "Yes" : "No"]), [4, 8, 9], true);
+  sel.onchange = drawShows; drawShows();
+  const note = $("#states-note"); note.replaceChildren("Source: box scores in Wikipedia tour articles (");
+  th.tours_with_us_shows.forEach((t, i) => { if (i) note.append(", "); const a = el("a", t.title); a.href = t.url; a.target = "_blank"; a.rel = "noopener noreferrer"; note.append(a); });
+  note.append("). Index = 50% sell-out rate (smoothed toward the US rate) + 20% average fill + 30% sold-out dates. Shows without a published capacity are listed but not scored."
+    + " Venue capacity is per night (the box score's capacity ÷ dates, or the same venue's other box scores)."
+    + " Usual ticketer is the company the venue normally sells concerts through; a tour can use a different one."
+    + (th.unknown_state ? ` ${th.unknown_state} US show(s) couldn't be matched to a state.` : ""));
+}
+
+const CAT_LABELS = {
+  site_crash_outage: "Website: crash / outage", site_errors: "Website: errors / glitches", checkout_payment: "Website: checkout / payment",
+  login_account: "Website: login / account", queue_waiting_room: "Website: queue / waiting room",
+  bots_automated: "Bots: automated buying", scalpers_brokers: "Bots: scalpers / brokers",
+  passcode_failure: "Passcode: not working", code_not_received: "Passcode: never received", code_leaked_shared: "Passcode: leaked / shared",
+  verified_fan_waitlist: "Passcode: waitlisted / not selected",
+  sold_out_fast: "Sold out / shut out", pricing_fees: "Pricing / fees", resale_markup: "Resale markups" };
+const GROUP_LABELS = { website: "Website issues", bots: "Bots / scalpers", passcodes: "Passcode problems" };
+
+function renderNews(rd) {
+  const card = $("#news-card");
+  card.classList.remove("hidden");
+  $("#news-empty").classList.toggle("hidden", !!rd);
+  $("#news-body").classList.toggle("hidden", !rd);
+  if (!rd) { $("#news-window").textContent = ""; return; }
+  $("#news-window").textContent = "· past " + rd.window.replace(/^(\d+)/, "$1 ");
+  const k = $("#news-kpis"); k.replaceChildren(
+    kpi(fmt(rd.complaints), "Complaint stories", `of ${fmt(rd.articles_analyzed)} sale-related articles`),
+    kpi(pct(rd.complaint_rate), "Complaint rate", `${fmt(rd.outlets)} outlets covered the sale`),
+    ...Object.entries(GROUP_LABELS).map(([g, label]) => {
+      const v = rd.by_group?.[g];
+      return kpi(fmt(v?.count ?? 0), label, v?.count ? `${pct(v.share)} of complaint stories` : "none found");
+    }),
+    kpi(Object.entries(rd.by_phase).map(([p, n]) => `${p} ${n}`).join(" · ") || "—", "By sale phase"));
+  const cats = $("#news-cats"); cats.replaceChildren();
+  const entries = Object.entries(rd.by_category);
+  if (!entries.length) cats.append(el("div", "No complaints found", "muted"));
+  entries.forEach(([c, v]) => {
+    const row = el("div", null, "cat"), track = el("div", null, "track"), fill = el("div", null, "fill");
+    fill.style.width = Math.round(v.share * 100) + "%"; track.append(fill);
+    row.append(el("span", CAT_LABELS[c] || c), track, el("span", `${v.count} (${pct(v.share)})`, "muted"));
+    cats.append(row);
+  });
+  const ph = $("#news-phrases"); ph.replaceChildren();
+  rd.top_phrases.forEach(([t, n]) => ph.append(el("span", `${t} ×${n}`, "tag")));
+  const tbl = $("#news-top"); tbl.replaceChildren();
+  const hr = el("tr"); ["Date", "Outlet", "Headline", "Phase", "Categories"].forEach(h => hr.append(el("th", h))); tbl.append(hr);
+  pager(tbl, rd.top_complaints, c => {
+    const tr = el("tr"), link = el("td");
+    if (typeof c.url === "string" && c.url.startsWith("https://news.google.com/")) {
+      const a = el("a", c.title || "(untitled)"); a.href = c.url; a.target = "_blank"; a.rel = "noopener noreferrer"; link.append(a);
+    } else link.textContent = c.title || "(untitled)";
+    const catCell = el("td"); c.categories.forEach(x => catCell.append(el("span", CAT_LABELS[x] || x, "tag")));
+    tr.append(el("td", c.published || "—"), el("td", c.source || "—"), link, el("td", c.phase), catCell);
+    return tr;
+  });
+}
+
+function renderHistory() {
+  $("#history-card").classList.toggle("hidden", !lookups.length);
+  rows($("#history"), ["Time", "Artist", "Venue", "City/State", "Pop", "Presale", "Onsale", "Sessions", "Human %", "Bot %"],
+    lookups.map(r => [new Date(r.generated_at).toLocaleTimeString(), r.artist, r.input.venue || "—",
+      [r.input.city, r.input.state].filter(Boolean).join(", ") || "—", r.popularity_score ?? "—",
+      pct(r.estimate?.presale_sellout_probability), pct(r.estimate?.onsale_sellout_probability), fmt(r.estimate?.total_sessions),
+      r.estimate?.human_percent ?? "—", r.estimate?.bot_percent ?? "—"]), [4, 5, 6, 7, 8, 9], true);
+}
+
+const CSV_COLS = [
+  ["generated_at", r => r.generated_at], ["artist", r => r.artist], ["venue", r => r.input.venue], ["city", r => r.input.city], ["state", r => r.input.state],
+  ["verified_fan", r => r.input.verified_fan], ["popularity_score", r => r.popularity_score],
+  ...["spotify_popularity", "spotify_followers", "spotify_monthly_listeners", "spotify_latest_release", "spotify_latest_release_date", "spotify_release_count",
+      "spotify_url", "lastfm_listeners", "lastfm_playcount",
+      "wikipedia_article", "wikipedia_daily_views", "wikipedia_momentum"].map(k => [k, r => r.metrics[k]]),
+  ...["capacity", "active_buyers", "demand_ratio", "presale_sellout_probability", "onsale_sellout_probability",
+      "total_sessions", "sessions_low", "sessions_high", "human_sessions", "bot_sessions", "human_percent", "bot_percent"].map(k => [k, r => r.estimate?.[k]]),
+  ["venue_capacity", r => r.venue_capacity?.capacity],
+  ["venue_capacity_source", r => r.venue_capacity ? (r.venue_capacity.source === "entered" ? "entered" : r.venue_capacity.url) : null],
+  ["state_rank", r => r.tour_history?.location?.summary?.rank], ["state_popularity_index", r => r.tour_history?.location?.summary?.popularity_index],
+  ["state_sellout_rate", r => r.tour_history?.location?.summary?.sellout_rate], ["us_sellout_rate", r => r.tour_history?.us_sellout_rate],
+  ["top_state", r => r.tour_history?.by_state?.[0]?.state],
+  ["news_window", r => r.news?.window], ["news_articles", r => r.news?.articles_analyzed], ["news_outlets", r => r.news?.outlets],
+  ["news_complaints", r => r.news?.complaints], ["news_complaint_rate", r => r.news?.complaint_rate],
+  ["news_bot_mention_share", r => r.news?.bot_mention_share],
+  ...Object.keys(GROUP_LABELS).map(g => ["news_" + g + "_stories", r => r.news ? (r.news.by_group?.[g]?.count ?? 0) : null]),
+  ...Object.keys(CAT_LABELS).map(c => ["news_" + c, r => r.news ? (r.news.by_category[c]?.count ?? 0) : null]),
+];
+
+function cell(v) {
+  if (v == null) return "";
+  let s = String(v);
+  if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;  // block spreadsheet formula injection
+  return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
+
+function toCSV(list) {
+  const lines = [CSV_COLS.map(c => c[0]).join(",")];
+  list.forEach(r => lines.push(CSV_COLS.map(c => cell(c[1](r))).join(",")));
+  const stories = list.flatMap(r => (r.news?.top_complaints || []).map(c => [r, c]));
+  if (stories.length) {
+    lines.push("", "artist,published,outlet,headline,phase,categories,url");
+    stories.forEach(([r, c]) => lines.push([r.artist, c.published, c.source, c.title, c.phase, c.categories.join("; "),
+      c.url].map(cell).join(",")));
+  }
+  const states = list.flatMap(r => (r.tour_history?.by_state || []).map(s => [r, s]));
+  if (states.length) {
+    lines.push("", "artist,state_rank,state,popularity_index,engagements,show_dates,with_capacity,sold_out,sold_out_dates,sellout_rate,avg_fill,attendance,vs_us_rate,usual_ticketers,cities");
+    states.forEach(([r, s]) => lines.push([r.artist, s.rank, s.state, s.popularity_index, s.engagements, s.show_dates, s.with_capacity, s.sold_out,
+      s.sold_out_dates, s.sellout_rate, s.avg_fill, s.attendance, s.vs_us, Object.entries(s.ticketers || {}).map(([c, n]) => `${c} ${n}`).join("; "),
+      s.cities.join("; ")].map(cell).join(",")));
+  }
+  const shows = list.flatMap(r => (r.tour_history?.shows || []).map(s => [r, s]));
+  if (shows.length) {
+    lines.push("", "artist,state,city,venue,venue_type,venue_capacity,usual_ticketer,tour,year,shows,dates,attendance,capacity,fill,sold_out");
+    shows.forEach(([r, s]) => lines.push([r.artist, s.state, s.city, s.venue, s.venue_type, s.venue_capacity, s.ticketer, s.tour, s.year, s.shows, s.dates.join("; "), s.attendance,
+      s.capacity, s.fill, s.sold_out].map(cell).join(",")));
+  }
+  return lines.join("\n");
+}
+
+function download(name, text, type) {
+  const url = URL.createObjectURL(new Blob([text], { type }));
+  const a = Object.assign(document.createElement("a"), { href: url, download: name });
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+const slug = (s) => (s || "artist").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const stamp = () => new Date().toISOString().slice(0, 16).replace(/[:T]/g, "");
+
+$("#dl-csv").onclick = () => current && download(`musicstats-${slug(current.artist)}-${stamp()}.csv`, toCSV([current]), "text/csv");
+$("#dl-json").onclick = () => current && download(`musicstats-${slug(current.artist)}-${stamp()}.json`, JSON.stringify(current, null, 2), "application/json");
+$("#dl-all-csv").onclick = () => download(`musicstats-all-${stamp()}.csv`, toCSV(lookups), "text/csv");
+$("#dl-all-json").onclick = () => download(`musicstats-all-${stamp()}.json`, JSON.stringify(lookups, null, 2), "application/json");
+
+$("#clear-history").onclick = () => {
+  if (!confirm(`Clear all ${lookups.length} lookup(s) from this session? Download them first if you need them.`)) return;
+  lookups.length = 0; current = null;
+  $("#out").classList.add("hidden"); $("#news-card").classList.add("hidden"); $("#states-card").classList.add("hidden");
+  renderHistory();
+};
+$("#clear").onclick = () => { $("#form").reset(); ["#out", "#news-card", "#states-card"].forEach(s => $(s).classList.add("hidden")); current = null; };
+
+$("#form").onsubmit = async (ev) => {
+  ev.preventDefault();
+  const fd = new FormData(ev.target), body = {};
+  for (const [k, v] of fd.entries()) if (v !== "") body[k] = v;
+  body.verified_fan = fd.has("verified_fan");
+  body.include_news = fd.has("include_news");
+  body.include_tours = fd.has("include_tours");
+  const btn = $("#go"); btn.disabled = true; btn.textContent = "Fetching…";
+  try {
+    const res = await fetch("/api/analyze", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || res.statusText);
+    lookups.unshift(data); render(data); renderHistory();
+  } catch (e) {
+    $("#out").classList.remove("hidden"); $("#msgs").replaceChildren(el("div", "Error: " + e.message, "err"));
+  } finally { btn.disabled = false; btn.textContent = "Get stats"; }
+};
+
+fetch("/api/status").then(r => r.json()).then(s => {
+  if (!s.sources_enabled.includes("google_news")) {
+    const opt = $("#news-opt"); opt.querySelector("input").checked = false; opt.querySelector("input").disabled = true;
+    opt.title = "Unset MUSICSTATS_DISABLE_GOOGLE_NEWS in .env to enable";
+    opt.lastChild.textContent = " Sale complaints in the news (disabled)";
+  }
+  if (!s.sources_enabled.includes("wikipedia")) {
+    const opt = $("#tours-opt"); opt.querySelector("input").checked = false; opt.querySelector("input").disabled = true;
+    opt.title = "Unset MUSICSTATS_DISABLE_WIKIPEDIA in .env to enable";
+    opt.lastChild.textContent = " Popularity by state (disabled)";
+  }
+  $("#sources").textContent = s.sources_enabled.length ? "Live data: " + s.sources_enabled.join(", ") : "No data sources: manual metrics mode";
+}).catch(() => { $("#sources").textContent = "server offline"; });
+</script>
+</body>
+</html>
